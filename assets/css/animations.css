@@ -1,0 +1,866 @@
+/* ----------------------------------------------
+ * Respiração
+ * ---------------------------------------------- */
+
+.breathing,
+.img-wrapper:has(img[alt*="breathing"]) {
+  animation: breathing 4s ease-in-out infinite;
+  transform-origin: bottom;
+}
+
+@keyframes breathing {
+  0%,
+  100% {
+    transform: scaleY(1);
+  }
+  50% {
+    transform: scaleY(1.036);
+  }
+}
+
+.breathingLow,
+.img-wrapper:has(img[alt*="breathingLow"]) {
+  animation-name: breathingLow;
+  animation-duration: 8s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  transform-origin: bottom;
+}
+
+@keyframes breathingLow {
+  0%,
+  100% {
+    transform: scaleY(1);
+  }
+  50% {
+    transform: scaleY(1.012);
+  }
+}
+
+/* ----------------------------------------------
+ * Flutuação
+ * ---------------------------------------------- */
+
+.float,
+.img-wrapper:has(img[alt*="float"]) {
+  animation-name: float;
+  animation-duration: 3s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease-in-out;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(-2px);
+  }
+
+  50% {
+    transform: translateY(2px);
+  }
+}
+
+.floatRandom {
+  --duration: 15.4702s;
+  --delay: -17.7988s;
+
+  animation: floatRandom var(--duration) ease-in-out var(--delay) infinite;
+}
+
+@keyframes floatRandom {
+  0% {
+    transform: translate(0px, 0px) rotate(-1deg);
+  }
+
+  25% {
+    transform: translate(8px, -10px) rotate(0.5deg);
+  }
+
+  50% {
+    transform: translate(2px, -16px) rotate(1deg);
+  }
+
+  75% {
+    transform: translate(-7px, -8px) rotate(-0.5deg);
+  }
+
+  100% {
+    transform: translate(0px, 0px) rotate(-1deg);
+  }
+}
+
+/* ----------------------------------------------
+ * Delay
+ * ---------------------------------------------- */
+
+.delay-1 {
+  animation-delay: 0.4s !important;
+}
+
+.delay-2 {
+  animation-delay: 0.8s !important;
+}
+
+.delay-3 {
+  animation-delay: 1.2s !important;
+}
+
+.delay-4 {
+  animation-delay: 1.6s !important;
+}
+
+.delay-5 {
+  animation-delay: 2s !important;
+}
+
+/* ----------------------------------------------
+ * Fade In
+ * ---------------------------------------------- */
+
+.fade-in {
+  opacity: 0;
+  animation-name: fadeIn;
+  animation-duration: 1.25s;
+  animation-timing-function: ease;
+  animation-fill-mode: forwards;
+  animation-delay: 0.3s;
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.fade-in-up {
+  animation-name: fadeInUp;
+  animation-duration: 1.4s;
+  animation-timing-function: ease;
+  animation-iteration-count: 1;
+  animation-fill-mode: forwards;
+  animation-delay: 0.3s;
+}
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-index {
+  opacity: 0;
+  animation-name: fadeIn;
+  animation-duration: 5s;
+  animation-timing-function: ease;
+  animation-fill-mode: forwards;
+  animation-delay: 0.3s;
+}
+
+.fade-in-404 {
+  opacity: 0;
+  animation-name: fadeIn;
+  animation-duration: 3s;
+  animation-timing-function: ease;
+  animation-fill-mode: forwards;
+  animation-delay: 0.3s;
+}
+
+/* ----------------------------------------------
+ * Loading Wheel
+ * ---------------------------------------------- */
+
+.loading-wheel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+  height: 32px;
+  width: 32px;
+  aspect-ratio: 1/1;
+  animation: spin 1s linear infinite;
+}
+
+.loading-wheel::before {
+  content: "";
+  display: block;
+  width: 1em;
+  height: 1em;
+  background: no-repeat center/contain;
+  mask: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M225.15-146.41q-53.66 0-91.42-37.76-37.75-37.75-37.75-91.42 0-53.66 37.75-91.54Q171.49-405 225.15-405q53.67 0 91.54 37.87 37.88 37.88 37.88 91.54 0 53.67-37.88 91.42-37.87 37.76-91.54 37.76Zm509.7 0q-53.67 0-91.54-37.76-37.88-37.75-37.88-91.42 0-53.66 37.88-91.54Q681.18-405 734.85-405q53.66 0 91.42 37.87 37.75 37.88 37.75 91.54 0 53.67-37.75 91.42-37.76 37.76-91.42 37.76ZM480-555q-53.66 0-91.54-37.87-37.87-37.88-37.87-91.54 0-53.67 37.87-91.42 37.88-37.76 91.54-37.76 53.66 0 91.54 37.76 37.87 37.75 37.87 91.42 0 53.66-37.87 91.54Q533.66-555 480-555Z"/></svg>');
+  background-color: #fff;
+}
+
+/* ----------------------------------------------
+ * Dropdown
+ * ---------------------------------------------- */
+
+@keyframes dropdownAnimation {
+  0% {
+    max-height: 0;
+  }
+
+  100% {
+    max-height: 500px;
+  }
+}
+
+/* ----------------------------------------------
+ * Flicker
+ * ---------------------------------------------- */
+
+.flicker {
+  animation: flickerAnimation 280ms infinite alternate;
+}
+
+@keyframes flickerAnimation {
+  0% {
+    opacity: 1;
+    text-shadow:
+      0 0 4px currentColor,
+      0 0 12px currentColor;
+  }
+  40% {
+    opacity: 0.92;
+  }
+  70% {
+    opacity: 0.97;
+  }
+  100% {
+    opacity: 0.75;
+    text-shadow: 0 0 6px currentColor;
+  }
+}
+
+.flicker-soft {
+  filter: drop-shadow(0 0 6px #0ff);
+  animation-name: flicker-soft;
+  animation-duration: 1.2s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes flicker-soft {
+  0%,
+  20%,
+  40%,
+  60%,
+  80%,
+  100% {
+    opacity: 1;
+  }
+  10%,
+  30%,
+  50%,
+  70%,
+  90% {
+    opacity: 0.85;
+  }
+}
+
+.flicker-opacity {
+  animation-name: flicker-opacity;
+  animation-duration: 1.8s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes flicker-opacity {
+  0% {
+    opacity: 0.6;
+  }
+  10% {
+    opacity: 0.8;
+  }
+  20% {
+    opacity: 0.6;
+  }
+  30% {
+    opacity: 0.9;
+  }
+  40% {
+    opacity: 0.7;
+  }
+  55% {
+    opacity: 1;
+  }
+  70% {
+    opacity: 0.85;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+/* ----------------------------------------------
+ * Tilt
+ * ---------------------------------------------- */
+
+.tilt,
+.img-wrapper:has(img[alt*="tilt"]) {
+  animation-name: tilt;
+  animation-duration: 6s;
+  animation-timing-function: cubic-bezier(0.43, 0, 0.43, 1);
+  animation-iteration-count: infinite;
+}
+
+@keyframes tilt {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(1.3deg);
+  }
+}
+
+/* ----------------------------------------------
+ * Idle Zoom
+ * ---------------------------------------------- */
+
+.idle-zoom {
+  animation-name: zoom;
+  animation-duration: 15s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+@keyframes zoom {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.03);
+  }
+}
+
+/* ----------------------------------------------
+ * Load
+ * ---------------------------------------------- */
+
+/* <div class="progressive-loader">
+        <img src="" class="progressive-img">
+  <div class="progressive-mask"></div>
+</div> */
+
+.progressive-loader {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+}
+
+.progressive-img {
+  display: block;
+  /* filter: brightness(0.7) contrast(1.2); */
+}
+
+.progressive-mask {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 100%;
+  background: repeating-linear-gradient(
+    to top,
+    var(--clr-black-t0) 0 12px,
+    var(--clr-black-t0) 12px 24px
+  );
+  animation: progressive-reveal 5s steps(2) forwards;
+  pointer-events: none;
+  z-index: 2;
+}
+
+@keyframes progressive-reveal {
+  0% {
+    height: 100%;
+  }
+  10% {
+    height: 100%;
+  }
+  16% {
+    height: 89%;
+  }
+  26% {
+    height: 76%;
+  }
+  29% {
+    height: 70%;
+  }
+  40% {
+    height: 61%;
+  }
+  50% {
+    height: 50%;
+  }
+  55% {
+    height: 41%;
+  }
+  74% {
+    height: 36%;
+  }
+  81% {
+    height: 20%;
+  }
+  90% {
+    height: 14%;
+  }
+  100% {
+    height: 0%;
+  }
+}
+
+/* ----------------------------------------------
+ * Memory Fragment
+ * ---------------------------------------------- */
+
+.memory-fragment,
+.img-wrapper:has(img[alt*="memory-fragment"]) {
+  /* backdrop-filter: blur(3px); */
+  transform-origin: center;
+  animation-name: fragmentFloat;
+  animation-duration: 8s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease-in-out;
+}
+
+.memory-fragment::before,
+.img-wrapper:has(img[alt*="memory-fragment"])::before {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  animation-name: gradientShift;
+  animation-duration: 4s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease-in-out;
+}
+
+@keyframes fragmentFloat {
+  0%,
+  100% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+
+  50% {
+    transform: translate(5px, -5px) rotate(0.5deg);
+  }
+}
+
+@keyframes gradientShift {
+  0%,
+  100% {
+    opacity: 0.3;
+  }
+
+  50% {
+    opacity: 0.6;
+  }
+}
+
+/* ----------------------------------------------
+ * Glitch
+ * ---------------------------------------------- */
+
+.glitch,
+.img-wrapper:has(img[alt*="glitch"]) {
+  /* display: inline-block; */
+  animation-name: glitch;
+  animation-duration: 7s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes glitch {
+  0%,
+  100% {
+    transform: translate(0);
+    filter: opacity(1);
+  }
+
+  94% {
+    transform: translate(-2px, 1px);
+    filter: opacity(0.87);
+  }
+
+  96% {
+    transform: translate(1px, -2px);
+    filter: opacity(0.94);
+  }
+
+  98% {
+    transform: translate(-1px, -1px);
+    filter: opacity(0.8);
+  }
+}
+
+/* ----------------------------------------------
+ * Online Status
+ * ---------------------------------------------- */
+
+.status-indicator {
+  width: 0.84em;
+  height: 0.84em;
+
+  display: inline-block;
+
+  margin-right: 0.5em;
+
+  background: transparent;
+
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 50%;
+  border-color: currentColor;
+
+  position: relative;
+  z-index: 1;
+
+  &::after {
+    content: "";
+
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+
+    width: inherit;
+    height: inherit;
+
+    border-width: inherit;
+    border-style: inherit;
+    border-color: inherit;
+    border-radius: inherit;
+
+    opacity: 0.7;
+
+    animation-name: radar-pulse;
+    animation-duration: 1.5s;
+    animation-iteration-count: infinite;
+  }
+}
+
+.status-indicator.bw {
+  border-color: var(--clr-white);
+}
+
+@keyframes radar-pulse {
+  0% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 0.7;
+  }
+
+  100% {
+    transform: translate(-50%, -50%) scale(3);
+    opacity: 0;
+  }
+}
+
+/* ----------------------------------------------
+ * Bounce
+ * ---------------------------------------------- */
+
+@keyframes bounce {
+  0% {
+    transform: translateY(0);
+  }
+  30% {
+    transform: translateY(-5px);
+  }
+  50% {
+    transform: translateY(0);
+  }
+  70% {
+    transform: translateY(-2px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@keyframes bounceLoop {
+  0%,
+  20%,
+  50%,
+  80%,
+  100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-8px);
+  }
+  60% {
+    transform: translateY(-4px);
+  }
+}
+
+/**
+ * ----------------------------------------
+ * animation jello-vertical
+ * ----------------------------------------
+ */
+
+@keyframes jello-vertical {
+  0% {
+    -webkit-transform: scale3d(1, 1, 1);
+    transform: scale3d(1, 1, 1);
+  }
+
+  30% {
+    -webkit-transform: scale3d(0.75, 1.25, 1);
+    transform: scale3d(0.75, 1.25, 1);
+  }
+
+  40% {
+    -webkit-transform: scale3d(1.25, 0.75, 1);
+    transform: scale3d(1.25, 0.75, 1);
+  }
+
+  50% {
+    -webkit-transform: scale3d(0.85, 1.15, 1);
+    transform: scale3d(0.85, 1.15, 1);
+  }
+
+  65% {
+    -webkit-transform: scale3d(1.05, 0.95, 1);
+    transform: scale3d(1.05, 0.95, 1);
+  }
+
+  75% {
+    -webkit-transform: scale3d(0.95, 1.05, 1);
+    transform: scale3d(0.95, 1.05, 1);
+  }
+
+  100% {
+    -webkit-transform: scale3d(1, 1, 1);
+    transform: scale3d(1, 1, 1);
+  }
+}
+
+/* ----------------------------------------------
+ * Efeito de máquina de escrever
+ * Fonte: https://css-tricks.com/snippets/assets/css/typewriter-effect/
+ * ---------------------------------------------- */
+
+/* The typing effect */
+@keyframes typing {
+  from {
+    width: 0;
+  }
+
+  to {
+    width: 100%;
+  }
+}
+
+/* The typewriter cursor effect */
+@keyframes blink-caret {
+  from,
+  to {
+    border-color: transparent;
+  }
+
+  50% {
+    border-color: var(--clr-white);
+  }
+}
+
+/* Apenas a barrinha */
+@keyframes blinkSudden {
+  0%,
+  50% {
+    opacity: 1;
+  }
+
+  51%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0;
+  }
+}
+
+.typewriter-barra {
+  display: inline-block;
+  width: 0.16px;
+  height: 1em;
+  background: currentColor;
+  vertical-align: bottom;
+  margin-left: 2px;
+  margin-bottom: 2px;
+
+  animation-name: blinkSudden;
+  animation-duration: 0.75s;
+  animation-iteration-count: infinite;
+}
+
+.typewriter {
+  width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  border-right: 0.1em solid var(--clr-white);
+  letter-spacing: 0.18px;
+  margin: 0 auto;
+
+  animation:
+    typing 3.5s steps(40, end),
+    blink-caret 0.75s step-end infinite;
+}
+
+/* ----------------------------------------------
+ * Glow
+ * ---------------------------------------------- */
+
+.glow,
+.img-wrapper:has(img[alt*="glow"]) {
+  animation-name: glow;
+  animation-duration: 3s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+
+@keyframes glow {
+  from {
+    text-shadow:
+      0 0 5px lch(from currentColor 72% 35 280 / 0.1),
+      0 0 2px lch(from currentColor 72% 35 280 / 0.3),
+      0 0 5px lch(from currentColor 72% 35 280 / 0.4),
+      0 0 5px lch(from currentColor 72% 35 280 / 0.2),
+      0 0 5px lch(from currentColor 72% 35 280 / 0.5),
+      0 0 2px lch(from currentColor 72% 35 280 / 0),
+      0 0 5px lch(from currentColor 72% 35 280 / 0.3);
+  }
+  to {
+    text-shadow:
+      0 0 10px lch(from currentColor 72% 35 280 / 0.3),
+      0 0 10px lch(from currentColor 72% 35 280 / 0),
+      0 0 10px lch(from currentColor 72% 35 280 / 0.5),
+      0 0 5px lch(from currentColor 72% 35 280 / 0.2),
+      0 0 10px lch(from currentColor 72% 35 280 / 0.4),
+      0 0 5px lch(from currentColor 72% 35 280 / 0.3),
+      0 0 10px lch(from currentColor 72% 35 280 / 0.1);
+  }
+}
+
+/* ----------------------------------------------
+ * Dropdown
+ * ---------------------------------------------- */
+
+@keyframes animateDown {
+  0% {
+    opacity: 0;
+    transform: translatey(-15px);
+  }
+  100% {
+    opacity: 1;
+    transform: translatey(0);
+  }
+}
+
+/* ----------------------------------------------
+ * Spin
+ * ---------------------------------------------- */
+
+.spin,
+.img-wrapper:has(img[alt*="spin"]),
+.spin-slow,
+.img-wrapper:has(img[alt*="spin-slow"]) {
+  animation-name: spin;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  transform-origin: 50% 50%;
+}
+
+.spin,
+.img-wrapper:has(img[alt*="spin"]) {
+  animation-duration: 2s;
+}
+
+.spin-slow,
+.img-wrapper:has(img[alt*="spin-slow"]) {
+  animation-duration: 6s;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* ----------------------------------------------
+ * Shake
+ * ---------------------------------------------- */
+
+.img-wrapper:has(img[alt*="shake"]) {
+  animation-name: jumpShake;
+  animation-duration: 0.8s;
+  animation-iteration-count: 1;
+}
+
+@keyframes jumpShake {
+  0% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateY(-9px);
+  }
+  35% {
+    transform: translateY(-9px) rotate(17deg);
+  }
+  55% {
+    transform: translateY(-9px) rotate(-17deg);
+  }
+  65% {
+    transform: translateY(-9px) rotate(17deg);
+  }
+  75% {
+    transform: translateY(-9px) rotate(-17deg);
+  }
+  100% {
+    transform: translateY(0) rotate(0);
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .bounce:hover,
+  .img-wrapper:has(img[alt*="bounce"]):hover {
+    animation-name: bounce;
+    animation-duration: 2s;
+    animation-timing-function: var(--cubic-bezier);
+  }
+
+  .jello-vertical:hover,
+  .img-wrapper:has(img[alt*="jello-vertical"]):hover {
+    animation-name: jello-vertical;
+    animation-duration: 0.75s;
+    animation-iteration-count: both;
+  }
+
+  .shake:hover {
+    animation-name: jumpShake;
+    animation-duration: 0.8s;
+    animation-iteration-count: 1;
+  }
+}

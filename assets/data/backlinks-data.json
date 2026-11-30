@@ -1,0 +1,905 @@
+{
+  "/ciberespaco/": {
+    "url": "/ciberespaco/",
+    "outputPath": "./_site/ciberespaco/index.html",
+    "title": "Ciberespaço",
+    "preview": "<p>O ciberespaço é um espaço virtual formado por redes digitais interconectadas pelo mundo inteiro, onde ocorrem comunicação, troca de dados e interações sociais e técnicas.</p>",
+    "previewImage": "/assets/img/lain/lain-15.jpg"
+  },
+  "/contato/": {
+    "url": "/contato/",
+    "outputPath": "./_site/contato/index.html",
+    "title": "Contato",
+    "preview": "<p>Inspirado por OMNI, anapaulaendler, O Quinto Elemento (1997) e Blade Runner (1982).</p>",
+    "previewImage": "/assets/img/avatar/kaira.jpg"
+  },
+  "/curriculo/": {
+    "url": "/curriculo/",
+    "outputPath": "./_site/curriculo/index.html",
+    "title": "Currículo",
+    "preview": "<p>Vetorização e padronização de logotipos. Criação de artes para rótulos, estampas e materiais gráficos, com atenção à consistência visual, tipografia e detalhamento técnico. Participação ativa em processos de produção e impressão.</p>",
+    "previewImage": ""
+  },
+  "/faq/": {
+    "url": "/faq/",
+    "outputPath": "./_site/faq/index.html",
+    "title": "FAQ",
+    "preview": "<p>Meu nome é Mozart, e eu não tenho um piano.</p>",
+    "previewImage": ""
+  },
+  "/colecao/figures/": {
+    "url": "/colecao/figures/",
+    "outputPath": "./_site/colecao/figures/index.html",
+    "title": "Figures",
+    "preview": "<p>colecao figures</p>",
+    "previewImage": "/assets/img/colecao/figures/godzilla-bolsa.png"
+  },
+  "/arte/fim-do-arco-iris/": {
+    "url": "/arte/fim-do-arco-iris/",
+    "outputPath": "./_site/arte/fim-do-arco-iris/index.html",
+    "title": "Fim do arco-íris (2023)",
+    "preview": "<p>Desenho tradicional que sobrepus com uma fotografia que tirei.</p>",
+    "previewImage": "/assets/img/arte/fim-do-arco-iris.jpg"
+  },
+  "/arte/fenequinho/": {
+    "url": "/arte/fenequinho/",
+    "outputPath": "./_site/arte/fenequinho/index.html",
+    "title": "Fenequinho (2026)",
+    "preview": "<p>arte fenequinho</p>",
+    "previewImage": "/assets/img/arte/fenequinho.jpg"
+  },
+  "/arte/mascotes-comissao-de-formatura-direito-usp-ribeirao/": {
+    "url": "/arte/mascotes-comissao-de-formatura-direito-usp-ribeirao/",
+    "outputPath": "./_site/arte/mascotes-comissao-de-formatura-direito-usp-ribeirao/index.html",
+    "title": "Mascotes Comissão de formatura Direito USP Ribeirão (2023-2025)",
+    "preview": "<p>Coletânea de mascotes em vetor ilustrados e um logo para a Comissão de formatura do curso de Direito da USP de Ribeirão Preto.</p>",
+    "previewImage": "/assets/img/designs/marcas/logo-comissao.jpg"
+  },
+  "/arte/mestre-ensinador/": {
+    "url": "/arte/mestre-ensinador/",
+    "outputPath": "./_site/arte/mestre-ensinador/index.html",
+    "title": "Mestre Ensinador (2022)",
+    "preview": "<p>arte mestre-ensinador</p>",
+    "previewImage": "/assets/img/arte/digital/mestre-ensinador-2022.jpg"
+  },
+  "/arte/renascimento/": {
+    "url": "/arte/renascimento/",
+    "outputPath": "./_site/arte/renascimento/index.html",
+    "title": "Renascimento (2018)",
+    "preview": "<p>arte renascimento</p>",
+    "previewImage": "/assets/img/arte/renascimento.jpg"
+  },
+  "/design/bate-papo-canino/": {
+    "url": "/design/bate-papo-canino/",
+    "outputPath": "./_site/design/bate-papo-canino/index.html",
+    "title": "Bate-Papo Canino (2024)",
+    "preview": "<p>Bate-Papo Canino é um curta-metragem de animação híbrida realizado em 2024 como Trabalho de Conclusão de Curso para a minha graduação em Design Gráfico na Universidade Estadual Paulista. Foram utilizados Adobe Photoshop, Adobe Premiere Pro e Adobe After Eff...</p>",
+    "previewImage": "/assets/img/designs/bate_papo_canino/bate-papo-canino-thumbnail.jpg"
+  },
+  "/design/underground-underdogs/": {
+    "url": "/design/underground-underdogs/",
+    "outputPath": "./_site/design/underground-underdogs/index.html",
+    "title": "Underground Underdogs (2018)",
+    "preview": "<p>Em 2018, colaborei com o Underground Underdogs, um blog conhecido no cenário do rap e hip-hop underground nos EUA, em uma série de projetos distintos. Me destaquei criando materiais gráficos para dois shows independentes realizados em Boston, o primeiro em...</p>",
+    "previewImage": "/assets/img/designs/uu-poster-shows-2018.jpg"
+  },
+  "/design/phonesex-e-booty-call/": {
+    "url": "/design/phonesex-e-booty-call/",
+    "outputPath": "./_site/design/phonesex-e-booty-call/index.html",
+    "title": "Phonesex e Booty Call (2020-2024)",
+    "preview": "<p>Em 2020, criei uma capa alternativa para a música 'Phonesex', do rapper brasileiro Yung Lixo, com participação de Yumaru. Em 2024, também criei uma capa para 'Booty Call', a sequência da música anterior, lançada dois anos depois. As duas músicas se compleme...</p>",
+    "previewImage": "/assets/img/designs/Phonesex/3.jpg"
+  },
+  "/design/fucking-life/": {
+    "url": "/design/fucking-life/",
+    "outputPath": "./_site/design/fucking-life/index.html",
+    "title": "Fucking Life (2025)",
+    "preview": "<p>Montagem para o lançamento da música 'Fucking Life' da banda Império Contra-Ataca!, com visuais do anime FLCL.</p>",
+    "previewImage": "/assets/img/designs/thumbnails/fucking-life-2025-thumbnail.jpg"
+  },
+  "/design/reviver/": {
+    "url": "/design/reviver/",
+    "outputPath": "./_site/design/reviver/index.html",
+    "title": "Reviver (2023)",
+    "preview": "<p>design reviver</p>",
+    "previewImage": "/assets/img/designs/reviver-2023.jpg"
+  },
+  "/design/camisetas-esportivas/": {
+    "url": "/design/camisetas-esportivas/",
+    "outputPath": "./_site/design/camisetas-esportivas/index.html",
+    "title": "Camisetas esportivas (2024)",
+    "preview": "<p>Trabalhos selecionados</p>",
+    "previewImage": "/assets/img/designs/moda/selected-works-moda-2.jpg"
+  },
+  "/design/doce-sussi/": {
+    "url": "/design/doce-sussi/",
+    "outputPath": "./_site/design/doce-sussi/index.html",
+    "title": "Doce Sussi (2023)",
+    "preview": "<p>Identidade visual e concept de embalagem para a Doce Sussi, um empreendimento independente de doces artesanais do interior de São Paulo, que estava fora de serviço desde o período da pandemia, e buscou retomar as atividades em 2023. A ideia com o projeto er...</p>",
+    "previewImage": "/assets/img/designs/marcas/doce-sussi-caixa.jpg"
+  },
+  "/design/logofolio/": {
+    "url": "/design/logofolio/",
+    "outputPath": "./_site/design/logofolio/index.html",
+    "title": "Logofolio (2022)",
+    "preview": "<p>design logofolio</p>",
+    "previewImage": "/assets/img/designs/marcas/bombodoom-logo-fundo.jpg"
+  },
+  "/design/coletanea-de-capas-de-albuns/": {
+    "url": "/design/coletanea-de-capas-de-albuns/",
+    "outputPath": "./_site/design/coletanea-de-capas-de-albuns/index.html",
+    "title": "Coletânea de capas de álbuns (2020)",
+    "preview": "<p>design coletanea-de-capas-de-albuns</p>",
+    "previewImage": "/assets/img/designs/oliver-block-by-block-west-2020.jpg"
+  },
+  "/fotografia/dsc06540/": {
+    "url": "/fotografia/dsc06540/",
+    "outputPath": "./_site/fotografia/dsc06540/index.html",
+    "title": "Sem título (2026)",
+    "preview": "<p>fotografia dsc06540</p>",
+    "previewImage": "/assets/img/fotografia/dsc06540.jpg"
+  },
+  "/fotografia/dsc06537/": {
+    "url": "/fotografia/dsc06537/",
+    "outputPath": "./_site/fotografia/dsc06537/index.html",
+    "title": "Sem título (2026)",
+    "preview": "<p>fotografia dsc06537</p>",
+    "previewImage": "/assets/img/fotografia/dsc06537.jpg"
+  },
+  "/fotografia/dsc06488/": {
+    "url": "/fotografia/dsc06488/",
+    "outputPath": "./_site/fotografia/dsc06488/index.html",
+    "title": "Sem título (2025)",
+    "preview": "<p>fotografia dsc06488</p>",
+    "previewImage": "/assets/img/fotografia/dsc06488.jpg"
+  },
+  "/fotografia/dsc06473/": {
+    "url": "/fotografia/dsc06473/",
+    "outputPath": "./_site/fotografia/dsc06473/index.html",
+    "title": "Sem título (2025)",
+    "preview": "<p>fotografia dsc06473</p>",
+    "previewImage": "/assets/img/fotografia/dsc06473.jpg"
+  },
+  "/fotografia/planeta-inseto/": {
+    "url": "/fotografia/planeta-inseto/",
+    "outputPath": "./_site/fotografia/planeta-inseto/index.html",
+    "title": "Planeta Inseto (2025)",
+    "preview": "<p>Fotografias tiradas no Planeta Inseto, em São Paulo capital, em novembro de 2025.</p>",
+    "previewImage": "/assets/img/fotografia/dsc06440.jpg"
+  },
+  "/fotografia/sakuras/": {
+    "url": "/fotografia/sakuras/",
+    "outputPath": "./_site/fotografia/sakuras/index.html",
+    "title": "Sakuras (2025)",
+    "preview": "<p>Tiradas no Café Cardcaptor Sakura, em São Paulo capital, em novembro de 2025. É um lugar muito bonitinho e o café é ótimo! Pedi também um pão com ovo, mas não tinha gosto de absolutamente nada.</p>",
+    "previewImage": "/assets/img/fotografia/dsc06402.jpg"
+  },
+  "/fotografia/godzilla/": {
+    "url": "/fotografia/godzilla/",
+    "outputPath": "./_site/fotografia/godzilla/index.html",
+    "title": "Godzilla (2025)",
+    "preview": "<p>Hambúrguer do Godzilla que comi no Eat Asia, em São Paulo capital. Sempre que vou a São Paulo, não deixo de visitar o restaurante, porque a comida é realmente muito boa. Dessa vez, tentei pedir algo diferente, e não me decepcionou.</p>",
+    "previewImage": "/assets/img/fotografia/dsc06386.jpg"
+  },
+  "/fotografia/fossa/": {
+    "url": "/fotografia/fossa/",
+    "outputPath": "./_site/fotografia/fossa/index.html",
+    "title": "Fossa (2025)",
+    "preview": "<p>fotografia fossa</p>",
+    "previewImage": "/assets/img/fotografia/dsc06316.jpg"
+  },
+  "/fotografia/alemao/": {
+    "url": "/fotografia/alemao/",
+    "outputPath": "./_site/fotografia/alemao/index.html",
+    "title": "Alemão (2025)",
+    "preview": "<p>fotografia alemao</p>",
+    "previewImage": "/assets/img/fotografia/dsc06292.jpg"
+  },
+  "/fotografia/dsc06301/": {
+    "url": "/fotografia/dsc06301/",
+    "outputPath": "./_site/fotografia/dsc06301/index.html",
+    "title": "Sem título (2025)",
+    "preview": "<p>fotografia dsc06301</p>",
+    "previewImage": "/assets/img/fotografia/dsc06301.jpg"
+  },
+  "/fotografia/maria-joaquina/": {
+    "url": "/fotografia/maria-joaquina/",
+    "outputPath": "./_site/fotografia/maria-joaquina/index.html",
+    "title": "Maria Joaquina (2025)",
+    "preview": "<p>fotografia maria-joaquina</p>",
+    "previewImage": "/assets/img/fotografia/dsc06280.jpg"
+  },
+  "/fotografia/amantes/": {
+    "url": "/fotografia/amantes/",
+    "outputPath": "./_site/fotografia/amantes/index.html",
+    "title": "Amantes (2025)",
+    "preview": "<p>fotografia amantes</p>",
+    "previewImage": "/assets/img/fotografia/dsc06260.jpg"
+  },
+  "/fotografia/dsc06219/": {
+    "url": "/fotografia/dsc06219/",
+    "outputPath": "./_site/fotografia/dsc06219/index.html",
+    "title": "Sem título (2025)",
+    "preview": "<p>fotografia dsc06219</p>",
+    "previewImage": "/assets/img/fotografia/dsc06219.jpg"
+  },
+  "/fotografia/dsc06199/": {
+    "url": "/fotografia/dsc06199/",
+    "outputPath": "./_site/fotografia/dsc06199/index.html",
+    "title": "Sem título (2025)",
+    "preview": "<p>fotografia dsc06199</p>",
+    "previewImage": "/assets/img/fotografia/dsc06199.jpg"
+  },
+  "/fotografia/dsc06206/": {
+    "url": "/fotografia/dsc06206/",
+    "outputPath": "./_site/fotografia/dsc06206/index.html",
+    "title": "Sem título (2025)",
+    "preview": "<p>fotografia dsc06206</p>",
+    "previewImage": "/assets/img/fotografia/dsc06206.jpg"
+  },
+  "/fotografia/buyu/": {
+    "url": "/fotografia/buyu/",
+    "outputPath": "./_site/fotografia/buyu/index.html",
+    "title": "Buyu (2025)",
+    "preview": "<p>fotografia buyu</p>",
+    "previewImage": "/assets/img/fotografia/dsc05970.jpg"
+  },
+  "/fotografia/graal/": {
+    "url": "/fotografia/graal/",
+    "outputPath": "./_site/fotografia/graal/index.html",
+    "title": "Graal (2025)",
+    "preview": "<p>fotografia graal</p>",
+    "previewImage": "/assets/img/fotografia/dsc06106.jpg"
+  },
+  "/fotografia/dsc06145/": {
+    "url": "/fotografia/dsc06145/",
+    "outputPath": "./_site/fotografia/dsc06145/index.html",
+    "title": "Sem título (2025)",
+    "preview": "<p>fotografia dsc06145</p>",
+    "previewImage": "/assets/img/fotografia/dsc06145.jpg"
+  },
+  "/fotografia/dsc05957/": {
+    "url": "/fotografia/dsc05957/",
+    "outputPath": "./_site/fotografia/dsc05957/index.html",
+    "title": "Sem título (2025)",
+    "preview": "<p>fotografia dsc05957</p>",
+    "previewImage": "/assets/img/fotografia/dsc05957.jpg"
+  },
+  "/fotografia/dsc05938/": {
+    "url": "/fotografia/dsc05938/",
+    "outputPath": "./_site/fotografia/dsc05938/index.html",
+    "title": "Sem título (2025)",
+    "preview": "<p>fotografia dsc05938</p>",
+    "previewImage": "/assets/img/fotografia/dsc05938.jpg"
+  },
+  "/fotografia/dsc05941/": {
+    "url": "/fotografia/dsc05941/",
+    "outputPath": "./_site/fotografia/dsc05941/index.html",
+    "title": "Sem título (2025)",
+    "preview": "<p>fotografia dsc05941</p>",
+    "previewImage": "/assets/img/fotografia/dsc05941.jpg"
+  },
+  "/fotografia/so-posso-imaginar-tudo-que-foi-visto-pelos-seus-olhos/": {
+    "url": "/fotografia/so-posso-imaginar-tudo-que-foi-visto-pelos-seus-olhos/",
+    "outputPath": "./_site/fotografia/so-posso-imaginar-tudo-que-foi-visto-pelos-seus-olhos/index.html",
+    "title": "Só posso imaginar tudo que foi visto pelos seus olhos (2025)",
+    "preview": "<p>fotografia so-posso-imaginar-tudo-que-foi-visto-pelos-seus-olhos</p>",
+    "previewImage": "/assets/img/fotografia/20250327-171307.jpg"
+  },
+  "/fotografia/arcos/": {
+    "url": "/fotografia/arcos/",
+    "outputPath": "./_site/fotografia/arcos/index.html",
+    "title": "Arcos (2023)",
+    "preview": "<p>fotografia arcos</p>",
+    "previewImage": "/assets/img/fotografia/090622-01-small.jpg"
+  },
+  "/fotografia/amiguinho/": {
+    "url": "/fotografia/amiguinho/",
+    "outputPath": "./_site/fotografia/amiguinho/index.html",
+    "title": "Amiguinho (2023)",
+    "preview": "<p>fotografia amiguinho</p>",
+    "previewImage": "/assets/img/fotografia/090622-02-small.jpg"
+  },
+  "/fotografia/mimi/": {
+    "url": "/fotografia/mimi/",
+    "outputPath": "./_site/fotografia/mimi/index.html",
+    "title": "Mimi (2023)",
+    "preview": "<p>fotografia mimi</p>",
+    "previewImage": "/assets/img/fotografia/061223-01-small.jpg"
+  },
+  "/fotografia/mel/": {
+    "url": "/fotografia/mel/",
+    "outputPath": "./_site/fotografia/mel/index.html",
+    "title": "Mel (2023)",
+    "preview": "<p>fotografia mel</p>",
+    "previewImage": "/assets/img/fotografia/dsc-0009-small.jpg"
+  },
+  "/fotografia/061223-03-small/": {
+    "url": "/fotografia/061223-03-small/",
+    "outputPath": "./_site/fotografia/061223-03-small/index.html",
+    "title": "Sem título (2023)",
+    "preview": "<p>fotografia 061223-03-small</p>",
+    "previewImage": "/assets/img/fotografia/061223-03-small.jpg"
+  },
+  "/fotografia/adao-e-eva/": {
+    "url": "/fotografia/adao-e-eva/",
+    "outputPath": "./_site/fotografia/adao-e-eva/index.html",
+    "title": "Adão e Eva (2023)",
+    "preview": "<p>Um ensaio de moda que explora a dualidade da natureza humana e a transgressão como caminho para a felicidade. Inspirado na mitologia de Adão e Eva, mostra Eva celebrando a alegria e a desobediência ao comer a maçã, mantendo a leveza mesmo diante da repressã...</p>",
+    "previewImage": "/assets/img/fotografia/moda-01-small.jpg"
+  },
+  "/fotografia/pos-mundo/": {
+    "url": "/fotografia/pos-mundo/",
+    "outputPath": "./_site/fotografia/pos-mundo/index.html",
+    "title": "Pós-Mundo (2023)",
+    "preview": "<p>fotografia pos-mundo</p>",
+    "previewImage": "/assets/img/fotografia/pos-mundo-01-small.jpg"
+  },
+  "/programacao/kaomoji-generator/": {
+    "url": "/programacao/kaomoji-generator/",
+    "outputPath": "./_site/programacao/kaomoji-generator/index.html",
+    "title": "Kaomoji Generator (2025)",
+    "preview": "<p>Kaomoji Generator é uma ferramenta online de geração e compilação de kaomoji (顔文字) que conta com um gerador interativo, filtragem e feedback de áudio.</p>",
+    "previewImage": "/assets/img/programacao/kaomoji-generator.jpg"
+  },
+  "/programacao/psykos/": {
+    "url": "/programacao/psykos/",
+    "outputPath": "./_site/programacao/psykos/index.html",
+    "title": "Psykos (2025)",
+    "preview": "<p>Psykos é um bot autônomo que busca imagens aleatórias no Tumblr, analisa sua estética e as publica no Bluesky, usando APIs e bibliotecas avançadas.</p>",
+    "previewImage": "/assets/img/programacao/bettina-rheims-la-fille-au-casque-dor-the-girl-in-the-golden-helmet.jpg"
+  },
+  "/programacao/last-fm-reworked/": {
+    "url": "/programacao/last-fm-reworked/",
+    "outputPath": "./_site/programacao/last-fm-reworked/index.html",
+    "title": "Last.fm Reworked (2025)",
+    "preview": "<p>Last.fm Reworked é uma extensão de navegador que aperfeiçoa o layout e a interface de usuário do Last.fm. Ela oferece recursos de personalização com o objetivo de melhorar a usabilidade e a aparência do site, proporcionando uma experiência mais agradável e...</p>",
+    "previewImage": "/assets/img/programacao/lastfm-reworked-header.jpg"
+  },
+  "/programacao/ascii-art-generator-with-text/": {
+    "url": "/programacao/ascii-art-generator-with-text/",
+    "outputPath": "./_site/programacao/ascii-art-generator-with-text/index.html",
+    "title": "ASCII Art Generator with Text (2025)",
+    "preview": "<p>ASCII Art Generator with Text é uma página web que pode converter imagens em arte ASCII e adicionar um texto personalizado abaixo, com alguns efeitos sobrepostos para simular uma carta escrita em uma máquina de escrever.</p>",
+    "previewImage": "/assets/img/programacao/ascii-art-generator-header.jpg"
+  },
+  "/programacao/guizin-botson/": {
+    "url": "/programacao/guizin-botson/",
+    "outputPath": "./_site/programacao/guizin-botson/index.html",
+    "title": "guizin_botson (2021)",
+    "preview": "<p>guizin_botson é um bot para Twitter e Bluesky, programado por mim, que relembra tweets do guizin Ohh +Brabo!! (@guizin_jeferson), que desativou permanentemente sua conta na primeira metade de 2021.</p>",
+    "previewImage": "/assets/img/programacao/guizin-botson.jpg"
+  },
+  "/programacao/kepler/": {
+    "url": "/programacao/kepler/",
+    "outputPath": "./_site/programacao/kepler/index.html",
+    "title": "Kepler (2017)",
+    "preview": "<p>Kepler foi um projeto de uma plataforma web que permitiu controlar um telescópio do Instituto de Meteorologia de Bauru, desenvolvido em grupo em 2017 para o instituto como Trabalho de Conclusão de Curso para meu curso técnico em Informática no Colégio Técni...</p>",
+    "previewImage": "/assets/img/programacao/kepler/header.jpg"
+  },
+  "/arte/": {
+    "url": "/arte/",
+    "outputPath": "./_site/arte/index.html",
+    "title": "Minhas Artes",
+    "preview": "<p>arte</p>",
+    "previewImage": "/assets/img/arte/fim-do-arco-iris.jpg"
+  },
+  "/design/": {
+    "url": "/design/",
+    "outputPath": "./_site/design/index.html",
+    "title": "Meus Designs",
+    "preview": "<p>design</p>",
+    "previewImage": "/assets/img/designs/bate_papo_canino/bate-papo-canino-thumbnail.jpg"
+  },
+  "/fotografia/": {
+    "url": "/fotografia/",
+    "outputPath": "./_site/fotografia/index.html",
+    "title": "Minhas Fotografias",
+    "preview": "<p>fotografia</p>",
+    "previewImage": "/assets/img/fotografia/dsc06540.jpg"
+  },
+  "/programacao/": {
+    "url": "/programacao/",
+    "outputPath": "./_site/programacao/index.html",
+    "title": "Projetos de Programação",
+    "preview": "<p>programacao</p>",
+    "previewImage": "/assets/img/programacao/kaomoji-generator.jpg"
+  },
+  "/musica/letras/": {
+    "url": "/musica/letras/",
+    "outputPath": "./_site/musica/letras/index.html",
+    "title": "Letras",
+    "preview": "<p>musica letras</p>",
+    "previewImage": "/assets/img/lyrics/singer.gif"
+  },
+  "/lista-de-desejos/": {
+    "url": "/lista-de-desejos/",
+    "outputPath": "./_site/lista-de-desejos/index.html",
+    "title": "Lista de Desejos",
+    "preview": "<p>lista-de-desejos</p>",
+    "previewImage": "/assets/img/lista-de-desejos/to-love-ru-darkness-soska-golden-darkness-nurse.png"
+  },
+  "/miniblog/": {
+    "url": "/miniblog/",
+    "outputPath": "./_site/miniblog/index.html",
+    "title": "Miniblog",
+    "preview": "<p>Tenho ouvido muita bossa nova no trabalho e, por mais estranho que seja, isso tem realmente tornado o meu dia-a-dia significantemente menos estressante, pelo menos dentro do possível. Reconhecer quando eu tô estressado com algo e buscar me regular da forma...</p>",
+    "previewImage": "/assets/img/home-header.jpg"
+  },
+  "/moodboard/": {
+    "url": "/moodboard/",
+    "outputPath": "./_site/moodboard/index.html",
+    "title": "Moodboard",
+    "preview": "<p>moodboard</p>",
+    "previewImage": "/assets/img/moodboard/1aadc32c534ba61b09aeb660042f166f.jpg"
+  },
+  "/personagens/bella/": {
+    "url": "/personagens/bella/",
+    "outputPath": "./_site/personagens/bella/index.html",
+    "title": "Bella",
+    "preview": "<p>Isabella Doss, mais conhecida como Bella é uma mercenária nômade que atravessa a galáxia em busca de novos trabalhos. Num mundo marcado pela decadência e pela desconexão, ela tem o trabalho de lidar com lixo eletrônico em ruínas, enclaves urbanos e regiões...</p>",
+    "previewImage": "/assets/img/personagens/bella.png"
+  },
+  "/personagens/isaque/": {
+    "url": "/personagens/isaque/",
+    "outputPath": "./_site/personagens/isaque/index.html",
+    "title": "Isaque",
+    "preview": "<p>Isaque, originalmente um humano comum, tornou-se um demônio com poderes sobrenaturais após ser amaldiçoado com o poder do demônio Azazel por moradores de um pequeno viralejo.</p>",
+    "previewImage": "/assets/img/personagens/isaque.png"
+  },
+  "/personagens/duas-cores/": {
+    "url": "/personagens/duas-cores/",
+    "outputPath": "./_site/personagens/duas-cores/index.html",
+    "title": "Duas Cores",
+    "preview": "<p>Duas Caras é um demônio enviado do submundo que trabalha de assassino de aluguel.</p>",
+    "previewImage": "/assets/img/personagens/duas-cores.png"
+  },
+  "/personagens/allan/": {
+    "url": "/personagens/allan/",
+    "outputPath": "./_site/personagens/allan/index.html",
+    "title": "Allan",
+    "preview": "<p>Allan é um pato antropomórfico desfigurado e com uma reputação turva, conhecido por frequentar os portos decadentes, ruínas costeiras e canais de navegação que a maioria dos marinheiros prefere evitar. Pirata, contrabandista e sinalizador de mau agouro, ele...</p>",
+    "previewImage": "/assets/img/personagens/allan.png"
+  },
+  "/personagens/louie/": {
+    "url": "/personagens/louie/",
+    "outputPath": "./_site/personagens/louie/index.html",
+    "title": "Louie",
+    "preview": "<p>personagens louie</p>",
+    "previewImage": "/assets/img/personagens/louie.png"
+  },
+  "/personagens/a-morte/": {
+    "url": "/personagens/a-morte/",
+    "outputPath": "./_site/personagens/a-morte/index.html",
+    "title": "A Morte",
+    "preview": "<p>personagens a-morte</p>",
+    "previewImage": "/assets/img/personagens/morte.png"
+  },
+  "/personagens/punhos-de-fogo/": {
+    "url": "/personagens/punhos-de-fogo/",
+    "outputPath": "./_site/personagens/punhos-de-fogo/index.html",
+    "title": "Punhos de Fogo",
+    "preview": "<p>Punhos de Fogo é um lutador capaz de manipular o elemento fogo. Ele é o melhor amigo de Mãos de Cabelo.</p>",
+    "previewImage": "/assets/img/personagens/punhos-de-fogo.png"
+  },
+  "/personagens/maos-de-cabelo/": {
+    "url": "/personagens/maos-de-cabelo/",
+    "outputPath": "./_site/personagens/maos-de-cabelo/index.html",
+    "title": "Mãos de Cabelo",
+    "preview": "<p>Mãos de Cabelo é uma humana nascida com uma mutação que a garantiu a habilidade de manipular livremente o próprio cabelo, como se fossem apêndices de seu corpo. Além disso, cabelos crescem nas pontas dos seus dedos, podendo alcançar longos comprimentos se n...</p>",
+    "previewImage": "/assets/img/personagens/maos-de-cabelo.png"
+  },
+  "/personagens/colder/": {
+    "url": "/personagens/colder/",
+    "outputPath": "./_site/personagens/colder/index.html",
+    "title": "Colder",
+    "preview": "<p>Colder é um ser espiritual e espião na borda que separa o mundo urbano e o submundo, atuando como informante, observador e acumulador de confidências, percorrendo espaços proibidos do limbo sem ser notado. Alto, quieto e com uma aparência meio suspeita, ele...</p>",
+    "previewImage": "/assets/img/personagens/colder.png"
+  },
+  "/personagens/": {
+    "url": "/personagens/",
+    "outputPath": "./_site/personagens/index.html",
+    "title": "Personagens",
+    "preview": "<p>Essa é uma lista dos principais personagens já criados por mim. A maioria foi concebida durante a minha infância, mas adaptada com o passar dos anos.</p>",
+    "previewImage": "/assets/img/personagens/personagens-header.jpg"
+  },
+  "/pokemon/tcg/": {
+    "url": "/pokemon/tcg/",
+    "outputPath": "./_site/pokemon/tcg/index.html",
+    "title": "Pokémon TCG",
+    "preview": "<p>pokemon tcg</p>",
+    "previewImage": "/assets/img/pokemon/meowth-tcg.png"
+  },
+  "/portfolio/": {
+    "url": "/portfolio/",
+    "outputPath": "./_site/portfolio/index.html",
+    "title": "Portfólio",
+    "preview": "<p>portfolio</p>",
+    "previewImage": "/assets/img/projetos/icons/design.jpg"
+  },
+  "/sketchbooks/2019/": {
+    "url": "/sketchbooks/2019/",
+    "outputPath": "./_site/sketchbooks/2019/index.html",
+    "title": "Sketchbook 2019",
+    "preview": "<p>Não tenho muito orgulho desse sketchbook. Sinto que ele já tá meio velho e bem distante de quem eu sou hoje. Meu traço mudou bastante, principalmente na forma como desenho cada linha e no peso que atribuo a elas. Eu também tinha o costume de escrever do lad...</p>",
+    "previewImage": "/assets/img/sketchbooks/2019/image-20250422-1.jpg"
+  },
+  "/sketchbooks/2022/": {
+    "url": "/sketchbooks/2022/",
+    "outputPath": "./_site/sketchbooks/2022/index.html",
+    "title": "Sketchbook 2022",
+    "preview": "<p>Apesar de esse ser um sketchbook relativamente recente, ele já passou por umas poucas e boas. Eventualmente, ele começou a se desmontar e eu tive que cortar as páginas fora com um estilete pra preservá-las.</p>",
+    "previewImage": "/assets/img/sketchbooks/2022/sketchbook-2022-1.jpg"
+  },
+  "/sketchbooks/": {
+    "url": "/sketchbooks/",
+    "outputPath": "./_site/sketchbooks/index.html",
+    "title": "Sketchbooks",
+    "preview": "<p>sketchbooks</p>",
+    "previewImage": "/assets/img/sketchbooks/icons/sketchbooks-2019.jpg"
+  },
+  "/sonhos-log/": {
+    "url": "/sonhos-log/",
+    "outputPath": "./_site/sonhos-log/index.html",
+    "title": "Diário de Sonhos",
+    "preview": "<p>sonhos-log</p>",
+    "previewImage": "/assets/img/cat-sleep.png"
+  },
+  "/tv/": {
+    "url": "/tv/",
+    "outputPath": "./_site/tv/index.html",
+    "title": "TV",
+    "preview": "<p>tv</p>",
+    "previewImage": "https://i.ytimg.com/vi/HYHtcH5lRDw/hqdefault.jpg"
+  },
+  "/vizinhanca/": {
+    "url": "/vizinhanca/",
+    "outputPath": "./_site/vizinhanca/index.html",
+    "title": "Vizinhança",
+    "preview": "<p>Essa página foi fortemente inspirada por ribozone. ASCII Arts retiradas e adaptadas de ASCII Art Archive, FUNGI e Asciiarthub.</p>",
+    "previewImage": "/assets/img/88x31-banners/moots/dir-emptiness.png"
+  },
+  "/watchlist/": {
+    "url": "/watchlist/",
+    "outputPath": "./_site/watchlist/index.html",
+    "title": "Watchlist",
+    "preview": "<p>watchlist</p>",
+    "previewImage": ""
+  },
+  "/a-mascara/": {
+    "url": "/a-mascara/",
+    "outputPath": "./_site/a-mascara/index.html",
+    "title": "A Máscara",
+    "preview": "<p>Desde criança, minha mãe sempre foi muito protetora e me impedia de consumir conteúdos que, segundo ela, não me trariam nada positivo. Isso incluia alguns desenhos animados, como Dragon Ball, onde o público de um torneio grita constantemente pelo nome “Satã...</p>",
+    "previewImage": "/assets/img/a-mascara/a-mascara-1.jpg"
+  },
+  "/animacao-hibrida/": {
+    "url": "/animacao-hibrida/",
+    "outputPath": "./_site/animacao-hibrida/index.html",
+    "title": "Animação Híbrida",
+    "preview": "<p>A animação híbrida é um formato de animação que mistura duas ou mais técnicas distintas, como live action e desenho animado ou 2D e 3D.</p>",
+    "previewImage": "/assets/img/animacao_hibrida/who-framed-roger-rabbit.jpg"
+  },
+  "/animacao/": {
+    "url": "/animacao/",
+    "outputPath": "./_site/animacao/index.html",
+    "title": "Animação",
+    "preview": "<p>Animação é a arte de produzir movimento através de imagens estáticas sequenciais. Ela é amplamente utilizada no cinema, na televisão, nos videogames, entre outros.</p>",
+    "previewImage": "/assets/img/snoopy-come-home-3.jpg"
+  },
+  "/anime/": {
+    "url": "/anime/",
+    "outputPath": "./_site/anime/index.html",
+    "title": "Anime",
+    "preview": "<p>Anime é um gênero da animação japonesa caracterizado pela sua ampla variedade de temáticas e estilos artísticos únicos.</p>",
+    "previewImage": "/assets/img/nausicaa-3.jpg"
+  },
+  "/os/arch/": {
+    "url": "/os/arch/",
+    "outputPath": "./_site/os/arch/index.html",
+    "title": "Arch Linux",
+    "preview": "<p>(Ctrl + C para sair)</p>",
+    "previewImage": ""
+  },
+  "/ascii/": {
+    "url": "/ascii/",
+    "outputPath": "./_site/ascii/index.html",
+    "title": "ASCII",
+    "preview": "<p>ASCII (American Standard Code for Information Interchange) é um conjunto básico de 128 caracteres de 7 bits, em que cada bit individual representa um caractere único.</p>",
+    "previewImage": ""
+  },
+  "/biologia/": {
+    "url": "/biologia/",
+    "outputPath": "./_site/biologia/index.html",
+    "title": "Biologia",
+    "preview": "<p>biologia</p>",
+    "previewImage": "/assets/img/nausicaa-1.jpg"
+  },
+  "/budismo/": {
+    "url": "/budismo/",
+    "outputPath": "./_site/budismo/index.html",
+    "title": "Budismo",
+    "preview": "<p>As Quatro Nobres Verdades consistem da essência dos ensinamentos de Buda. Elas buscam reconhecer que o sofrimento existe e faz parte da experiência de viver, e afirmam que há uma causa para ele, há um fim e também uma causa para ocasionar esse fim. O propós...</p>",
+    "previewImage": "/assets/img/bitter.jpg"
+  },
+  "/carisma/": {
+    "url": "/carisma/",
+    "outputPath": "./_site/carisma/index.html",
+    "title": "Carisma",
+    "preview": "<p>Carisma é uma das melhores habilidades que um indivíduo pode aprender.</p>",
+    "previewImage": ""
+  },
+  "/cassette-futurism/": {
+    "url": "/cassette-futurism/",
+    "outputPath": "./_site/cassette-futurism/index.html",
+    "title": "Cassette Futurism",
+    "preview": "<p>Cassette Futurism é um subgênero da ficção científica caracterizada pela presença de tecnologia datada das décadas de 70 e 80, como fitas cassete, VHS, disquetes, polaróides e outras tecnologias analógicas, arquitetura e música, reimaginadas em um estilo re...</p>",
+    "previewImage": "/assets/img/alien-1979-tech-1.jpg"
+  },
+  "/cinema/": {
+    "url": "/cinema/",
+    "outputPath": "./_site/cinema/index.html",
+    "title": "Cinema",
+    "preview": "<p>Cinema é uma forma de contar histórias por meio de imagens em movimento a fim de evocar sentimentos e engajar o público, refletindo a experiência humana.</p>",
+    "previewImage": "/assets/img/lady-snowblood-1.jpg"
+  },
+  "/citacoes/": {
+    "url": "/citacoes/",
+    "outputPath": "./_site/citacoes/index.html",
+    "title": "Citações",
+    "preview": "<p>citacoes</p>",
+    "previewImage": "/assets/img/lain/lain-gods-quote.jpg"
+  },
+  "/colecao/": {
+    "url": "/colecao/",
+    "outputPath": "./_site/colecao/index.html",
+    "title": "Coleção",
+    "preview": "<p>Tenho muitos hobbies—às vezes, sinto que até demais, o que acaba não só me frustrando um pouco, como também sai meio caro de vez em quando. Desde que me entendo por gente, sempre gostei de colecionar, sejam DVDs, CDs, livros, entre outros. Devo ter começado...</p>",
+    "previewImage": "/assets/img/fotografia/dsc-15.jpg"
+  },
+  "/computador/": {
+    "url": "/computador/",
+    "outputPath": "./_site/computador/index.html",
+    "title": "Computador",
+    "preview": "<p>Um computador é uma máquina capaz de receber, armazenar, processar e enviar dados para a realização de uma série de tarefas, através de um sistema operacional. Eles podem ser desktops, laptops, tablets⁤, dispositivos móveis, entre outros, cada um com caract...</p>",
+    "previewImage": "/assets/img/lain/lain-8.jpg"
+  },
+  "/cyberpunk/": {
+    "url": "/cyberpunk/",
+    "outputPath": "./_site/cyberpunk/index.html",
+    "title": "Cyberpunk",
+    "preview": "<p>Cyberpunk é um subgênero da ficção científica que retrata futuros distópicos, dominados por megacorporações, onde tecnologia avançada coexiste com uma sociedade decadente, marginalização e opressão sistêmica.</p>",
+    "previewImage": "/assets/img/blade-runner-1.jpg"
+  },
+  "/desconexao/": {
+    "url": "/desconexao/",
+    "outputPath": "./_site/desconexao/index.html",
+    "title": "Desconexão",
+    "preview": "<p>Serviços de streaming destruiram não apenas o romantismo presente em visitar locadoras, explorar acervos gigantes e pegar um filme pra ver naquela noite, como também tiraram a nossa possibilidade de adquirir posse daqueles filmes e séries que são nossas fav...</p>",
+    "previewImage": ""
+  },
+  "/favoritos/": {
+    "url": "/favoritos/",
+    "outputPath": "./_site/favoritos/index.html",
+    "title": "Favoritos",
+    "preview": "<p>Essa página concentra todas as listas das minhas obras favoritas em diversas áreas e formatos.</p>",
+    "previewImage": "/assets/img/mulholland-drive-1.jpg"
+  },
+  "/getamped2/": {
+    "url": "/getamped2/",
+    "outputPath": "./_site/getamped2/index.html",
+    "title": "GetAmped 2",
+    "preview": "<p>GetAmped 2 foi um videogame do gênero MMO de luta desenvolvido pela CyberStep e lançado inicialmente em 2008. A jogabilidade foca em combates rápidos, onde os jogadores podem equipar diferentes acessórios pra mudar suas habilidades e armas.</p>",
+    "previewImage": "/assets/img/getamped2/illust.png"
+  },
+  "/guilhotina/": {
+    "url": "/guilhotina/",
+    "outputPath": "./_site/guilhotina/index.html",
+    "title": "Guilhotina",
+    "preview": "<p>Ela recebeu esse nome em homenagem ao médico francês Joseph-Ignace Guillotin, que, ironicamente, era contra a pena de morte. Ao perceber que ele não podia fazer as pessoas largarem a ideia da pena de morte, Guillotin tentou criar um mecanismo que permitisse...</p>",
+    "previewImage": "/assets/img/guillotine.jpg"
+  },
+  "/humanidade/": {
+    "url": "/humanidade/",
+    "outputPath": "./_site/humanidade/index.html",
+    "title": "Humanidade",
+    "preview": "<p>A humanidade é o conjunto de todos os seres humanos que habitam o planeta Terra.</p>",
+    "previewImage": "/assets/img/angels-egg-6.jpg"
+  },
+  "/ia/": {
+    "url": "/ia/",
+    "outputPath": "./_site/ia/index.html",
+    "title": "IA",
+    "preview": "<p>Não acho que toda inteligência artificial seja inerentemente ruim, mas que o ser humano certamente faz um uso terrível e maligno dela, usando-a em inúmeros contextos cuja implementação dela nunca sequer deveria ter sido considerada, como a arte, o entreteni...</p>",
+    "previewImage": "/assets/img/blade-runner-2049-1.jpg"
+  },
+  "/leitura/": {
+    "url": "/leitura/",
+    "outputPath": "./_site/leitura/index.html",
+    "title": "Leitura",
+    "preview": "<p>A leitura, seja esta de romances, mangás ou histórias em quadrinhos, é um meio de comunicação que utiliza palavras e figuras juntamente para transmitir mensagens.</p>",
+    "previewImage": ""
+  },
+  "/linguagem/": {
+    "url": "/linguagem/",
+    "outputPath": "./_site/linguagem/index.html",
+    "title": "Linguagem",
+    "preview": "<p>linguagem</p>",
+    "previewImage": ""
+  },
+  "/manga/": {
+    "url": "/manga/",
+    "outputPath": "./_site/manga/index.html",
+    "title": "Mangá",
+    "preview": "<p>Mangás são livros de histórias em quadrinhos ou graphic novels com origem japonesa. Em geral, eles são impressos em preto e branco para economizar recursos, reduzir o tempo de produção e manter os custos de impressão baixos.[1]</p>",
+    "previewImage": "/assets/img/oyasumi-punpun-1.jpg"
+  },
+  "/minecraft/": {
+    "url": "/minecraft/",
+    "outputPath": "./_site/minecraft/index.html",
+    "title": "Minecraft",
+    "preview": "<p>Minecraft é um videogame de 2011 em que o jogador pode construir o que quiser usando blocos. À noite, monstros aparecem, então é ideal de construir um abrigo antes que isso aconteça.</p>",
+    "previewImage": "/assets/img/minecraft/minecraft-header.jpg"
+  },
+  "/musica/": {
+    "url": "/musica/",
+    "outputPath": "./_site/musica/index.html",
+    "title": "Música",
+    "preview": "<p>Música é a arte da composição de sons para criar forma, harmonia, melodia, ritmo e expressão.</p>",
+    "previewImage": "/assets/img/music-board.jpg"
+  },
+  "/neurodiversidade/": {
+    "url": "/neurodiversidade/",
+    "outputPath": "./_site/neurodiversidade/index.html",
+    "title": "Neurodiversidade",
+    "preview": "<p>Neurodiversidade é um conceito que reconhece que existem diferentes formas de funcionamento do cérebro humano. Nenhum cérebro é igual a outro e cada indivíduo tem características próprias e necessidades específicas, não sendo possível definir um cérebro com...</p>",
+    "previewImage": "/assets/img/cat-profile-louis-wain.jpg"
+  },
+  "/no-fundo-de-tudo/": {
+    "url": "/no-fundo-de-tudo/",
+    "outputPath": "./_site/no-fundo-de-tudo/index.html",
+    "title": "No Fundo de Tudo",
+    "preview": "<p>Bright Eyes é uma banda que indubitavelmente marcou meu crescimento e influenciou muito minha formação pra que eu me tornasse o ser humano que sou hoje. At The Bottom Of Everything é uma das suas músicas mais reconhecidas, do álbum I’m Wide Awake, It’s Morn...</p>",
+    "previewImage": "/assets/img/bright-eyes-im-wide-awake-its-morning.jpg"
+  },
+  "/notas-arte/": {
+    "url": "/notas-arte/",
+    "outputPath": "./_site/notas-arte/index.html",
+    "title": "Notas de Arte",
+    "preview": "<p>notas-arte</p>",
+    "previewImage": "/assets/img/notas-arte/yoshinari-you-1.jpg"
+  },
+  "/notas-design/": {
+    "url": "/notas-design/",
+    "outputPath": "./_site/notas-design/index.html",
+    "title": "Notas de Design",
+    "preview": "<p>notas-design</p>",
+    "previewImage": ""
+  },
+  "/notas-fotografia/": {
+    "url": "/notas-fotografia/",
+    "outputPath": "./_site/notas-fotografia/index.html",
+    "title": "Notas de Fotografia",
+    "preview": "<p>notas-fotografia</p>",
+    "previewImage": "/assets/img/eureka-2000.jpg"
+  },
+  "/notas-programacao/": {
+    "url": "/notas-programacao/",
+    "outputPath": "./_site/notas-programacao/index.html",
+    "title": "Notas de Programação",
+    "preview": "<p>Desde pequeno, sempre me interessei por programação e desenvolvimento em um certo nível, especialmente web. Me lembro de passar horas inspecionando elementos em sites e analisando o código de blogs que acessava, por mais que não entendesse quase nada do que...</p>",
+    "previewImage": "/assets/img/ed-cowboy-bebop-floor.jpg"
+  },
+  "/onde-vivem-os-monstros/": {
+    "url": "/onde-vivem-os-monstros/",
+    "outputPath": "./_site/onde-vivem-os-monstros/index.html",
+    "title": "Onde Vivem os Monstros",
+    "preview": "<p>Onde Vivem os Monstros é um livro infantil de 1963 escrito e ilustrado por Maurice Sendak. Ele narra a história de um garoto rebelde e birrento chamado Max. Após ser colocado de castigo e sem jantar pela sua mãe, o menino começa a fantasiar e seu quarto é t...</p>",
+    "previewImage": "/assets/img/onde-vivem-os-monstros-header.jpg"
+  },
+  "/os/": {
+    "url": "/os/",
+    "outputPath": "./_site/os/index.html",
+    "title": "Sistema Operacional",
+    "preview": "<p>Um sistema operacional é o software que gerencia os recursos de hardware de um dispositivo, como processador, memória e periféricos, permite a execução de programas, e fornece uma interface entre o computador e o usuário.</p>",
+    "previewImage": ""
+  },
+  "/pokemon/": {
+    "url": "/pokemon/",
+    "outputPath": "./_site/pokemon/index.html",
+    "title": "Pokémon",
+    "preview": "<p>Pokémon é uma franquia multimídia da Nintendo que começou em 1996, no Game Boy, com Pokémon Red e Green. O que começou nos videogames cresceu pra um universo de monstros, aventuras e mitologia, também no anime, no TCG e em diversos spin-offs que surgiram ao...</p>",
+    "previewImage": "/assets/img/pokemon/subway-battle-yusuke-ohmura.jpg"
+  },
+  "/quizzes/": {
+    "url": "/quizzes/",
+    "outputPath": "./_site/quizzes/index.html",
+    "title": "Quizzes",
+    "preview": "<p>quizzes</p>",
+    "previewImage": "/assets/img/quizzes/28380-sonic.jpg"
+  },
+  "/regex/": {
+    "url": "/regex/",
+    "outputPath": "./_site/regex/index.html",
+    "title": "Regex",
+    "preview": "<p>Busca por tags &lt;code&gt; em markdown, que começam e terminam com uma única crase simples</p>",
+    "previewImage": ""
+  },
+  "/religiao/": {
+    "url": "/religiao/",
+    "outputPath": "./_site/religiao/index.html",
+    "title": "Religião",
+    "preview": "<p>Cresci numa família católica cristã. Já fui ateu e agnóstico. Hoje sou budista. Ainda assim, gosto bastante do cristianismo como mitologia.</p>",
+    "previewImage": "/assets/img/hermann-seeger-ruhe-auf-der-flucht.jpg"
+  },
+  "/romance/": {
+    "url": "/romance/",
+    "outputPath": "./_site/romance/index.html",
+    "title": "Romance",
+    "preview": "<p>Pra mim, uma das coisas mais difíceis da vida adulta tem sido aceitar que eu não posso sustentar relações sozinho, e que o outro tem que estar na mesma sintonia que eu, o que muitas vezes não acontece. Ás vezes, só resta aceitar que acabou. Não permita que...</p>",
+    "previewImage": "/assets/img/pierrot-le-fou.jpg"
+  },
+  "/saude-mental/": {
+    "url": "/saude-mental/",
+    "outputPath": "./_site/saude-mental/index.html",
+    "title": "Saúde Mental",
+    "preview": "<p>As pessoas vão tolerar até um certo ponto a autocrítica, porque mostra que você tem consciência de si, mas o ódio a si mesmo é só sabotagem contínua. Você deve fazer o possível pra se manter otimista, esperançoso e forte com relação a essas emoções na sua v...</p>",
+    "previewImage": "/assets/img/refined-mental-healh.jpg"
+  },
+  "/sobre/": {
+    "url": "/sobre/",
+    "outputPath": "./_site/sobre/index.html",
+    "title": "Sobre",
+    "preview": "<p>Sou um designer digital, artista multimídia, fotógrafo e programador brasileiro. Lançado em 2018, este site foi inicialmente criado com o propósito de ser um portfólio para o meu trabalho em design e arte no ciberespaço. Eventualmente, foi expandido para ta...</p>",
+    "previewImage": "/assets/img/kins/lain.jpg"
+  },
+  "/sonic/": {
+    "url": "/sonic/",
+    "outputPath": "./_site/sonic/index.html",
+    "title": "Sonic",
+    "preview": "<p>Sonic the Hedgehog é uma franquia multimídia da SEGA que começou em 1991 com o lançamento do jogo homônimo pra Mega Drive. O protagonista da série é um ouriço antropomórfico azul, Sonic, capaz de correr a uma velocidade extrema.</p>",
+    "previewImage": "/assets/img/sonic/sonic-header.jpg"
+  },
+  "/videogames/steam/": {
+    "url": "/videogames/steam/",
+    "outputPath": "./_site/videogames/steam/index.html",
+    "title": "Steam",
+    "preview": "<p>Este é o comando para alterar os jogos do destaque de &quot;colecionador de jogos&quot;. O terceiro parâmetro especifica a posição do jogo que deve ser alterado, enquanto o quarto indica o ID do produto na Steam, identificável pelo link de sua página.</p>",
+    "previewImage": ""
+  },
+  "/styleguide/": {
+    "url": "/styleguide/",
+    "outputPath": "./_site/styleguide/index.html",
+    "title": "Styleguide",
+    "preview": "<p>O objetivo desta página é mostrar e testar a stylesheet deste site. Grande parte das páginas usa o mesmo layout e é escrito em Markdown. O design deve ser legível e acessível tanto em navegadores completos quanto nos mais simples.</p>",
+    "previewImage": "/assets/img/home-header.jpg"
+  },
+  "/uses/": {
+    "url": "/uses/",
+    "outputPath": "./_site/uses/index.html",
+    "title": "Uses",
+    "preview": "<p>Isso é uma página uses, que cita tudo aquilo que uso de equipamento, software e configurações.</p>",
+    "previewImage": "/assets/img/echo-mini.jpg"
+  },
+  "/videogames/": {
+    "url": "/videogames/",
+    "outputPath": "./_site/videogames/index.html",
+    "title": "Videogames",
+    "preview": "<p>Videogames são jogos que envolvem interação em frente a uma tela e são jogados para entretenimento ou por desafios.</p>",
+    "previewImage": "/assets/img/videogames-dream.jpg"
+  },
+  "/yume-nikki/": {
+    "url": "/yume-nikki/",
+    "outputPath": "./_site/yume-nikki/index.html",
+    "title": "Yume Nikki",
+    "preview": "<p>Yume Nikki é um videogame de 2004 criado por KIKIYAMA. Nele, você controla Madotsuki, uma garota que se recusa a sair do próprio quarto, e explora os seus sonhos. Ao longo desses sonhos, estão espalhados 24 efeitos, itens especiais que alteram a aparência d...</p>",
+    "previewImage": "/assets/img/yume-nikki/yume-nikki-1.jpg"
+  },
+  "/akatsukigames/": {
+    "url": "/akatsukigames/",
+    "outputPath": "./_site/akatsukigames/index.html",
+    "title": "AkatsukiGames",
+    "preview": "<p>Fala Galera ! Beleza? Aqui é o Dioji trazendo mais um Post ! Então galera.. eu não postava faz um bom Tempo porque estava em Aulas e Blablabla.. Estou de Férias faz um bom Tempo já, não estava postando nem nas Férias porque prefiro ficar jogando alguns jogo...</p>",
+    "previewImage": "/assets/img/akatsukigames/slay-with-santa.jpg"
+  }
+}

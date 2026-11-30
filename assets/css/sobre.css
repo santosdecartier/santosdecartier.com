@@ -1,0 +1,80 @@
+.curriculo-wrapper {
+  display: flex;
+  justify-content: flex-end;
+  position: relative;
+  overflow: hidden;
+}
+
+.curriculo-wrapper figure {
+  width: fit-content;
+  margin: 0;
+  position: absolute;
+  inset: -8px;
+  z-index: 0;
+  pointer-events: none;
+  margin-block: 0 !important;
+
+  & .img-wrapper {
+    max-width: unset;
+  }
+
+  &::after {
+    content: "";
+    width: 100%;
+    height: 100%;
+    display: inline-block;
+    background: linear-gradient(
+      to right,
+      lch(from var(--clr-background) l c h / 0.1),
+      var(--clr-background) 71%
+    );
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+  }
+}
+
+.curriculo-meta {
+  --clr-box-bg: var(--clr-background-translucent);
+  width: auto;
+  display: flex;
+  position: relative;
+  font-size: 14px;
+  border-radius: 0;
+  border: 0;
+  outline: 0;
+
+  & > * {
+    margin-block: 0 !important;
+  }
+}
+
+table.curriculo-info {
+  height: fit-content;
+  background: transparent;
+  border: 0;
+
+  & th {
+    text-align: right;
+  }
+
+  & td {
+    text-align: left;
+    text-decoration: underline;
+    text-decoration-color: var(--clr-text-muted);
+  }
+}
+
+.curriculo-experiencia h2:first-child {
+  margin-block-start: 0;
+}
+
+.curriculo-experiencia h3 {
+  color: var(--clr-text-elevated);
+  padding: 0;
+  border: 0;
+}
+
+.curriculo-experiencia p {
+  margin-inline-start: var(--gap-xs);
+}

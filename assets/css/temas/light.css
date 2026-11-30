@@ -1,0 +1,95 @@
+/* ------------------------------------ */
+/*             Claro/Light              */
+/* ------------------------------------ */
+
+:root[data-theme="light"] {
+  /* ---------------------------------- */
+  /*               Base                 */
+  /* ---------------------------------- */
+
+  /* Cor principal */
+  --clr-accent-base: var(--clr-orange);
+
+  /* Texto */
+  --clr-text: var(--clr-black-t0);
+
+  /* Fundos */
+  --clr-background: var(--clr-white);
+  --clr-foreground: rgb(223, 223, 223);
+  --clr-backdrop: rgb(0, 0, 0);
+  --clr-border-base: rgb(123, 129, 154);
+
+  /* ---------------------------------- */
+  /*              Paleta                */
+  /* ---------------------------------- */
+
+  --clr-black-t0: rgb(48, 48, 48);
+  --clr-white: rgb(239, 239, 239);
+
+  --clr-yellow: rgb(253, 202, 2);
+  --clr-beige: rgb(199, 186, 163);
+  --clr-orange: rgb(255, 132, 0);
+  --clr-red: rgb(250, 55, 55);
+  --clr-pink: rgb(226, 131, 145);
+  --clr-purple: rgb(127, 137, 180);
+  --clr-blue: rgb(3, 84, 206);
+  --clr-cyan: rgb(184, 211, 207);
+  --clr-emerald: rgb(93, 162, 133);
+  --clr-green: rgb(159, 184, 137);
+  --clr-mint: rgb(207, 224, 207);
+  --clr-sage: rgb(184, 200, 179);
+  --clr-military: rgb(101, 118, 108);
+
+  /* ---------------------------------- */
+  /*    Configuração (Opcional)         */
+  /* ---------------------------------- */
+
+  /* Cor principal */
+  --accent-tone-t0: -24;
+  --accent-tone-t10: -16;
+  --accent-tone-t20: -8;
+  --accent-tone-t40: 8;
+  --accent-tone-t50: 18;
+
+  /* Texto */
+  --text-muted-lightness: 24;
+  --text-elevated-lightness: -32;
+
+  /* Fundos */
+  --bg-muted-lightness: 4;
+  --bg-elevated-lightness: -4;
+  --bg-elevated-chroma: 0;
+  --bg-translucent-alpha: 0.65;
+  --bg-gradient-mix: 94%;
+
+  /* Bordas */
+  --border-muted-opacity: 14%;
+  --border-opacity: 18%;
+  --border-elevated-opacity: 38%;
+
+  /* Escala de Cinzas */
+  --gray-t0-mix: 88%;
+  --gray-t10-mix: 79%;
+  --gray-t20-mix: 69%;
+  --gray-t30-mix: 57%;
+  --gray-t40-mix: 43%;
+  --gray-t50-mix: 29%;
+
+  /* Escala de Cores */
+  /* --tone-t0: ; */
+  /* --tone-t10: ; */
+  /* --tone-t20: ; */
+  /* --tone-t40: ; */
+  /* --tone-t50: ; */
+
+  /* ---------------------------------- */
+  /*      Componentes (Opcional)        */
+  /* ---------------------------------- */
+
+  /* --border-radius: ; */
+  /* --border-width: ; */
+  /* --border-style: ; */
+
+  /* --gradient-direction: ; */
+  --shadow-alpha: 0.1;
+}

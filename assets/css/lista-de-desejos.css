@@ -1,0 +1,48 @@
+/* :root {
+  --clr-background: cadetblue;
+} */
+
+header {
+  z-index: 1;
+}
+#listaDeDesejos {
+  z-index: 0;
+  position: absolute;
+  inset: 0;
+  /* background-image: url("../img/boxopen.png"); */
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  background-size: auto, cover;
+
+  & .listaDeDesejosItem {
+    position: absolute;
+    z-index: 20;
+  }
+}
+footer {
+  z-index: 2;
+}
+
+.listaDeDesejosItem figure .img-wrapper {
+  transition: var(--transition-time-normal) var(--cubic-bezier);
+}
+
+.listaDeDesejosItem {
+  cursor: grab;
+  width: fit-content;
+  position: relative;
+  padding: 1px;
+  transition-duration: 0.2s;
+  z-index: 20;
+
+  img {
+    position: inherit;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .listaDeDesejosItem figure .img-wrapper:hover {
+    transform: rotate(-2deg);
+  }
+}

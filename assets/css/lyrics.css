@@ -1,0 +1,82 @@
+#conteudo-letras {
+  height: 100%;
+  width: fit-content;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.balao {
+  width: 26rem;
+  height: auto;
+  padding: var(--padding-box-lg);
+  text-align: center !important;
+  transform: rotate(-2deg) rotateY(15deg) skew(4deg);
+}
+
+@keyframes bolha-anim {
+  0% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.balao #lyrics-text {
+  display: block;
+  font-size: 24px;
+  animation: bolha-anim 1s infinite alternate var(--cubic-bezier);
+  font-family: var(--font-family-heading);
+  font-weight: 600;
+}
+
+.balao #lyrics-song-meta {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-xs);
+  color: var(--clr-text-muted);
+  margin-top: var(--gap-xs);
+  padding: var(--gap-sm);
+}
+
+#lyrics-artist {
+  font-size: 12px;
+}
+
+img.singer-letras {
+  cursor: pointer;
+  transition:
+    transform var(--cubic-bezier) var(--transition-time-fast),
+    filter var(--cubic-bezier) var(--transition-time-fast);
+}
+
+@media (max-width: 770px) {
+  #conteudo-letras {
+    flex-direction: column;
+  }
+
+  .balao {
+    transform: none;
+  }
+
+  #conteudo-letras .box-wrapper.balao::after {
+    top: unset;
+    bottom: -8px;
+    right: unset;
+    left: 60px;
+    transform: translateY(50%);
+    clip-path: polygon(0px 100%, 100% 0%, 0px 0%);
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  img.singer-letras.outline:hover {
+    --outline-color: var(--clr-accent-t30);
+  }
+
+  img.singer-letras:hover {
+    transform: scale(97%) rotate(-4deg);
+  }
+}

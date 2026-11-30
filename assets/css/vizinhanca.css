@@ -1,0 +1,209 @@
+pre.asciiArt {
+  font-size: 1.3rem;
+  background: none;
+  overflow: unset;
+  display: flex;
+  flex-direction: column;
+}
+
+div.trem {
+  overflow: hidden;
+  animation: trem 1.7s ease-in-out infinite alternate;
+  transform-origin: bottom;
+}
+
+@keyframes trem {
+  0%,
+  100% {
+    transform: scaleY(0.98);
+  }
+  50% {
+    transform: scaleY(1.02);
+  }
+}
+
+.vizinhanca {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 0;
+}
+
+.vizinhanca section {
+  width: fit-content;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+}
+
+.vizinhanca section.terreno {
+  --janela-width: 10ch;
+  --janela-height: 2em;
+
+  position: relative;
+  top: -3em;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  line-height: 1em !important;
+
+  &:has(.casinha) {
+    --janela-left: 20px;
+    --janela-bottom: 28px;
+  }
+
+  &:has(.castelo) {
+    --janela-left: 243px;
+    --janela-bottom: 55px;
+  }
+
+  &:has(.casona) {
+    --janela-left: 257px;
+    --janela-bottom: 32px;
+
+    & span.fumaca {
+      position: absolute;
+      top: -77px;
+      left: -10px;
+    }
+  }
+
+  &:has(.predio) {
+    --janela-left: 104px;
+    --janela-bottom: 91px;
+    top: -2em;
+  }
+
+  &:has(.farol) {
+    --janela-left: 68px;
+    --janela-bottom: 30px;
+  }
+}
+
+.vizinhanca section > div,
+.vizinhanca section > div > div {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 16px;
+  align-items: flex-end;
+
+  position: relative;
+
+  white-space: pre;
+  unicode-bidi: embed;
+}
+
+.vizinhanca section.terreno div.mootInfo span.mootName {
+  padding: var(--btn--padding-sm);
+  border: var(--border-width, 1px) solid currentColor;
+}
+
+.vizinhanca section.terrenoSeparador pre.cerca {
+  position: relative;
+  top: 16px;
+}
+
+section.terreno .casaSlot > figure {
+  position: absolute;
+  left: var(--janela-left);
+  bottom: var(--janela-bottom);
+}
+
+pre span.fumaca {
+  transform-origin: right bottom;
+  will-change: transform, opacity;
+  animation: smokeWave 1.4s infinite alternate steps(6, end);
+}
+
+@keyframes smokeWave {
+  0% {
+    transform: translate(0, 0);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(3px, -2px);
+    opacity: 0.8;
+  }
+}
+
+.vizinhanca section.terreno pre.decoracao {
+  &.dec-macieira,
+  &.dec-arvoreGrande {
+    animation: arvoreWave 3.8s infinite steps(6, end);
+    transform-origin: bottom center;
+  }
+
+  &.dec-patinhos,
+  &.dec-cavaleiro,
+  &.dec-alien,
+  &.dec-coelho,
+  &.dec-gatinhoSentado,
+  &.dec-cachorro,
+  &.dec-anjo,
+  &.dec-pardal,
+  &.dec-coruja,
+  &.dec-cavalo,
+  &.dec-vaca {
+    animation: breathing 3s infinite steps(6, end);
+    transform-origin: bottom;
+  }
+
+  &.dec-gatinho {
+    animation: breathing 6s infinite steps(7, end);
+    transform-origin: bottom;
+  }
+
+  &.dec-antena {
+    animation: arvoreWave 3.8s infinite steps(6, end);
+    transform-origin: bottom center;
+    position: relative;
+    bottom: -2em;
+  }
+}
+
+@keyframes arvoreWave {
+  0% {
+    transform: scaleY(1) skewX(0deg);
+  }
+  18% {
+    transform: scaleY(0.992) skewX(0.4deg);
+  }
+  43% {
+    transform: scaleY(1.01) skewX(1deg);
+  }
+  62% {
+    transform: scaleY(0.997) skewX(0.2deg);
+  }
+  81% {
+    transform: scaleY(1.006) skewX(-0.5deg);
+  }
+  100% {
+    transform: scaleY(1) skewX(0deg);
+  }
+}
+
+section.terreno p {
+  max-width: 315px;
+  margin: 0;
+}
+
+@media (max-width: 770px) {
+  .vizinhanca .terreno {
+    position: static;
+    inset: 0;
+  }
+
+  .vizinhanca section.terrenoSeparador pre.cerca {
+    display: none;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .vizinhanca section.terreno pre.decoracao.dec-cachorro:hover {
+    animation-name: jumpShake;
+    animation-duration: 0.8s;
+    animation-iteration-count: 1;
+  }
+}

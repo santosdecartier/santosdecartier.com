@@ -1,0 +1,553 @@
+/* ----------------------------------------------
+ *  __     __         _                 _
+ \ \   / /_ _ _ __(_) __ ___   _____(_)___
+  \ \ / / _` | '__| |/ _` \ \ / / _ \ / __|
+   \ V / (_| | |  | | (_| |\ V /  __/ \__ \
+    \_/ \__,_|_|  |_|\__,_| \_/ \___|_|___/
+
+ * ---------------------------------------------- */
+
+/* ------------------------------------ */
+/*              Foundation              */
+/* ------------------------------------ */
+
+:root {
+  /* Bordas */
+  --border-radius-xs: round(up, calc(var(--border-radius) * 0.25), 1px);
+  --border-radius-sm: round(up, calc(var(--border-radius) * 0.5), 1px);
+  --border-radius: 0;
+  --border-width: 1px;
+  --border-style: solid;
+
+  /* Espaçamento */
+  --gap-xs: 4px;
+  --gap-sm: 8px;
+  --gap-md: 16px;
+  --gap-lg: 32px;
+  --gap-xl: 64px;
+
+  /* Padding */
+  --main-content-padding: 0;
+  --padding-header: 24px;
+  --padding-header-expanded: 24px 32px;
+  --padding-footer: 32px 16px;
+  --padding-body: 4vh 6vw;
+  --padding-box-sm: 8px 12px;
+  --padding-box: 24px;
+  --padding-box-lg: 32px;
+  --padding-box-xg: 48px;
+  --padding-modal: 72px;
+  --padding-input: round(up, 0.75rem, 1px) round(up, 1rem, 1px);
+  --btn--padding-sm: round(up, 0.4rem, 1px) round(up, 0.75rem, 1px);
+  --btn--padding: round(up, 0.6rem, 1px) round(up, 1rem, 1px);
+  --btn--padding-square-sm: round(up, 0.4rem, 1px) round(up, 0.6rem, 1px);
+  --padding-tags: 0.4ch 1.3ch;
+  --padding-tooltip: 0.45ch 1.5ch;
+
+  /* Motion */
+  --transition-time-fast: 0.12s;
+  --transition-time-normal: 0.25s;
+  --transition-time-slow: 0.5s;
+  --cubic-bezier-slow: cubic-bezier(0.39, 0.575, 0.565, 1);
+  --cubic-bezier: cubic-bezier(0.4, 0, 0.2, 1);
+  --cubic-bezier-fast: cubic-bezier(0.17, 0.9, 0.32, 1.28);
+
+  /* Layout */
+  --main-width: 736px;
+  --sidebar-width: 368px;
+
+  /* Mídia */
+  --img-main-width: var(--main-width);
+  --img-sidebar-width: var(--sidebar-width);
+  --img-sm-width: 296px;
+  --img-xs-width: 144px;
+  --img-fav-row-width: 200px;
+  --img-lg-avatar-w: 72px;
+  --img-md-avatar-w: 64px;
+  --img-sm-avatar-w: 48px;
+
+  /* Pôsteres */
+  --poster-sm-width: 112px;
+  --poster-md-width: 144px;
+  --poster-lg-width: 184px;
+  --poster-xl-width: 416px;
+
+  /* Estilo */
+  --shadow: drop-shadow(0px 1px 2px rgb(0 0 0 / var(--shadow-alpha)));
+  --shadow-lg: drop-shadow(
+    0 4px 8px rgb(0 0 0 / var(--shadow-alpha)),
+    0 12px 30px rgb(0 0 0 / var(--shadow-alpha))
+  );
+  --shadow-child: inset 0 -1px rgba(0, 0, 0, var(--shadow-alpha)); /* box-shadow */
+  --glow: inset 0 1px rgba(255, 255, 255, var(--glow-alpha)); /* box-shadow */
+  --glow-child: inset 0 -1px rgba(255, 255, 255, var(--glow-alpha)); /* box-shadow */
+  --outline-filter: drop-shadow(
+      var(--outline-width, var(--border-width))
+        var(--outline-width, var(--border-width)) 0
+        var(--outline-color, var(--clr-border))
+    )
+    drop-shadow(
+      calc(var(--outline-width, var(--border-width)) * -1)
+        calc(var(--outline-width, var(--border-width)) * -1) 0
+        var(--outline-color, var(--clr-border))
+    )
+    drop-shadow(
+      calc(var(--outline-width, var(--border-width)) * -1)
+        var(--outline-width, var(--border-width)) 0
+        var(--outline-color, var(--clr-border))
+    )
+    drop-shadow(
+      var(--outline-width, var(--border-width))
+        calc(var(--outline-width, var(--border-width)) * -1) 0
+        var(--outline-color, var(--clr-border))
+    );
+
+  /* Ícones */
+  --icon-size-sm: round(up, calc(var(--icon-size) * 0.86), 1px);
+  --icon-size: 1em;
+  --icon-size-lg: round(up, calc(var(--icon-size) * 1.71), 1px);
+  --logo-header-size: 40px;
+
+  /* Tipografia */
+  --font-size: 14px;
+  --line-height: 1.4;
+
+  --font-family-body: var(--font-sans);
+  --font-family-heading: "Poppins", var(--font-family-body);
+  --font-family-site-title: var(--font-family-heading);
+
+  --font-serif: Times, serif;
+  --font-sans: "DIN", sans-serif;
+  --font-mono: "Akkurat", monospace;
+  --font-mono-ascii: "jgs", var(--font-mono);
+  --font-mono-bitmap: "Acme", var(--font-mono);
+  --font-typewriter: "Kingthings", var(--font-mono);
+}
+
+/* ------------------------------------ */
+/*       Configuração das Escalas       */
+/* ------------------------------------ */
+
+:root {
+  /* Cor principal */
+  --accent-tone-t0: -30;
+  --accent-tone-t10: -20;
+  --accent-tone-t20: -10;
+  --accent-tone-t40: 10;
+  --accent-tone-t50: 20;
+
+  /* Texto */
+  --text-muted-lightness: -28;
+  --text-elevated-lightness: 24;
+
+  /* Fundos */
+  --bg-muted-lightness: -4;
+  --bg-elevated-lightness: 5;
+  --bg-elevated-chroma: 4;
+  --bg-translucent-alpha: 0.7;
+  --bg-gradient-mix: 87%;
+
+  /* Bordas */
+  --border-muted-opacity: 15%;
+  --border-opacity: 13%;
+  --border-elevated-opacity: 35%;
+
+  /* Escala de Cinzas */
+  --gray-t0-mix: 87%;
+  --gray-t10-mix: 81%;
+  --gray-t20-mix: 74%;
+  --gray-t30-mix: 64%;
+  --gray-t40-mix: 47%;
+  --gray-t50-mix: 32%;
+
+  /* Escala de Cores */
+  --tone-t0: -30;
+  --tone-t10: -20;
+  --tone-t20: -10;
+  --tone-t40: 10;
+  --tone-t50: 20;
+
+  --shadow-alpha: 0.2;
+  --glow-alpha: 0.32;
+}
+
+/* ------------------------------------ */
+/*             Paleta Base              */
+/* ------------------------------------ */
+
+:root {
+  /* ---------------------------------- */
+  /*               Base                 */
+  /* ---------------------------------- */
+
+  /* Cor principal */
+  --clr-accent-base: var(--clr-blue);
+
+  /* Texto */
+  --clr-text: var(--clr-white);
+
+  /* Fundos */
+  --clr-background: var(--clr-black-t0);
+
+  /* Cores Box */
+  --clr-box-bg: var(--clr-foreground);
+  --clr-box-text: var(--clr-text-box, var(--clr-text));
+  --clr-box-child-bg: var(--clr-background);
+  --clr-box-child-text: var(--clr-text);
+  --clr-box-outline: var(--clr-background);
+  --clr-box-border: var(--clr-border);
+
+  /* ---------------------------------- */
+  /*              Paleta                */
+  /* ---------------------------------- */
+
+  --clr-black-t0: rgb(20, 24, 28);
+  --clr-white: rgb(255, 255, 255);
+
+  --clr-yellow: rgb(255, 212, 41);
+  --clr-beige: rgb(192, 178, 145);
+  --clr-orange: rgb(230, 94, 40);
+  --clr-red: rgb(215, 54, 50);
+  --clr-pink: rgb(255, 112, 112);
+  --clr-purple: rgb(146, 86, 243);
+  --clr-blue: rgb(2, 169, 255);
+  --clr-cyan: rgb(5, 215, 230);
+  --clr-emerald: rgb(22, 197, 127);
+  --clr-green: rgb(104, 214, 57);
+  --clr-mint: rgb(144, 233, 192);
+  --clr-sage: rgb(190, 228, 210);
+  --clr-military: rgb(70, 88, 80);
+}
+
+/* ------------------------------------ */
+/*        Cálculos da Paleta            */
+/* ------------------------------------ */
+
+:root {
+  /* Monocromático */
+  --clr-black-t10: lch(from var(--clr-black-t0) calc(l + 6) calc(c - 100) h);
+  --clr-gray-t0: color-mix(
+    in oklab,
+    var(--clr-black-t0) var(--gray-t0-mix),
+    var(--clr-white)
+  );
+  --clr-gray-t10: color-mix(
+    in oklab,
+    var(--clr-black-t0) var(--gray-t10-mix),
+    var(--clr-white)
+  );
+  --clr-gray-t20: color-mix(
+    in oklab,
+    var(--clr-black-t0) var(--gray-t20-mix),
+    var(--clr-white)
+  );
+  --clr-gray-t30: color-mix(
+    in oklab,
+    var(--clr-black-t0) var(--gray-t30-mix),
+    var(--clr-white)
+  );
+  --clr-gray-t40: color-mix(
+    in oklab,
+    var(--clr-black-t0) var(--gray-t40-mix),
+    var(--clr-white)
+  );
+  --clr-gray-t50: color-mix(
+    in oklab,
+    var(--clr-black-t0) var(--gray-t50-mix),
+    var(--clr-white)
+  );
+
+  /* Escalas de Cor */
+
+  /* Amarelo */
+  --clr-yellow-t0: lch(from var(--clr-yellow-t30) calc(l + var(--tone-t0)) c h);
+  --clr-yellow-t10: lch(
+    from var(--clr-yellow-t30) calc(l + var(--tone-t10)) c h
+  );
+  --clr-yellow-t20: lch(
+    from var(--clr-yellow-t30) calc(l + var(--tone-t20)) c h
+  );
+  --clr-yellow-t30: var(--clr-yellow);
+  --clr-yellow-t40: lch(
+    from var(--clr-yellow-t30) calc(l + var(--tone-t40)) c h
+  );
+  --clr-yellow-t50: lch(
+    from var(--clr-yellow-t30) calc(l + var(--tone-t50)) c h
+  );
+
+  /* Bege */
+  --clr-beige-t0: lch(from var(--clr-beige-t30) calc(l + var(--tone-t0)) c h);
+  --clr-beige-t10: lch(from var(--clr-beige-t30) calc(l + var(--tone-t10)) c h);
+  --clr-beige-t20: lch(from var(--clr-beige-t30) calc(l + var(--tone-t20)) c h);
+  --clr-beige-t30: var(--clr-beige);
+  --clr-beige-t40: lch(from var(--clr-beige-t30) calc(l + var(--tone-t40)) c h);
+  --clr-beige-t50: lch(from var(--clr-beige-t30) calc(l + var(--tone-t50)) c h);
+
+  /* Laranja */
+  --clr-orange-t0: lch(from var(--clr-orange-t30) calc(l + var(--tone-t0)) c h);
+  --clr-orange-t10: lch(
+    from var(--clr-orange-t30) calc(l + var(--tone-t10)) c h
+  );
+  --clr-orange-t20: lch(
+    from var(--clr-orange-t30) calc(l + var(--tone-t20)) c h
+  );
+  --clr-orange-t30: var(--clr-orange);
+  --clr-orange-t40: lch(
+    from var(--clr-orange-t30) calc(l + var(--tone-t40)) c h
+  );
+  --clr-orange-t50: lch(
+    from var(--clr-orange-t30) calc(l + var(--tone-t50)) c h
+  );
+
+  /* Vermelho */
+  --clr-red-t0: lch(from var(--clr-red-t30) calc(l + var(--tone-t0)) c h);
+  --clr-red-t10: lch(from var(--clr-red-t30) calc(l + var(--tone-t10)) c h);
+  --clr-red-t20: lch(from var(--clr-red-t30) calc(l + var(--tone-t20)) c h);
+  --clr-red-t30: var(--clr-red);
+  --clr-red-t40: lch(from var(--clr-red-t30) calc(l + var(--tone-t40)) c h);
+  --clr-red-t50: lch(from var(--clr-red-t30) calc(l + var(--tone-t50)) c h);
+
+  /* Rosa */
+  --clr-pink-t0: lch(from var(--clr-pink-t30) calc(l + var(--tone-t0)) c h);
+  --clr-pink-t10: lch(from var(--clr-pink-t30) calc(l + var(--tone-t10)) c h);
+  --clr-pink-t20: lch(from var(--clr-pink-t30) calc(l + var(--tone-t20)) c h);
+  --clr-pink-t30: var(--clr-pink);
+  --clr-pink-t40: lch(from var(--clr-pink-t30) calc(l + var(--tone-t40)) c h);
+  --clr-pink-t50: lch(from var(--clr-pink-t30) calc(l + var(--tone-t50)) c h);
+
+  /* Roxo */
+  --clr-purple-t0: lch(from var(--clr-purple-t30) calc(l + var(--tone-t0)) c h);
+  --clr-purple-t10: lch(
+    from var(--clr-purple-t30) calc(l + var(--tone-t10)) c h
+  );
+  --clr-purple-t20: lch(
+    from var(--clr-purple-t30) calc(l + var(--tone-t20)) c h
+  );
+  --clr-purple-t30: var(--clr-purple);
+  --clr-purple-t40: lch(
+    from var(--clr-purple-t30) calc(l + var(--tone-t40)) c h
+  );
+  --clr-purple-t50: lch(
+    from var(--clr-purple-t30) calc(l + var(--tone-t50)) c h
+  );
+
+  /* Azul */
+  --clr-blue-t0: lch(from var(--clr-blue-t30) calc(l + var(--tone-t0)) c h);
+  --clr-blue-t10: lch(from var(--clr-blue-t30) calc(l + var(--tone-t10)) c h);
+  --clr-blue-t20: lch(from var(--clr-blue-t30) calc(l + var(--tone-t20)) c h);
+  --clr-blue-t30: var(--clr-blue);
+  --clr-blue-t40: lch(from var(--clr-blue-t30) calc(l + var(--tone-t40)) c h);
+  --clr-blue-t50: lch(from var(--clr-blue-t30) calc(l + var(--tone-t50)) c h);
+
+  /* Ciano */
+  --clr-cyan-t0: lch(from var(--clr-cyan-t30) calc(l + var(--tone-t0)) c h);
+  --clr-cyan-t10: lch(from var(--clr-cyan-t30) calc(l + var(--tone-t10)) c h);
+  --clr-cyan-t20: lch(from var(--clr-cyan-t30) calc(l + var(--tone-t20)) c h);
+  --clr-cyan-t30: var(--clr-cyan);
+  --clr-cyan-t40: lch(from var(--clr-cyan-t30) calc(l + var(--tone-t40)) c h);
+  --clr-cyan-t50: lch(from var(--clr-cyan-t30) calc(l + var(--tone-t50)) c h);
+
+  /* Esmeralda */
+  --clr-emerald-t0: lch(
+    from var(--clr-emerald-t30) calc(l + var(--tone-t0)) c h
+  );
+  --clr-emerald-t10: lch(
+    from var(--clr-emerald-t30) calc(l + var(--tone-t10)) c h
+  );
+  --clr-emerald-t20: lch(
+    from var(--clr-emerald-t30) calc(l + var(--tone-t20)) c h
+  );
+  --clr-emerald-t30: var(--clr-emerald);
+  --clr-emerald-t40: lch(
+    from var(--clr-emerald-t30) calc(l + var(--tone-t40)) c h
+  );
+  --clr-emerald-t50: lch(
+    from var(--clr-emerald-t30) calc(l + var(--tone-t50)) c h
+  );
+
+  /* Verde */
+  --clr-green-t0: lch(from var(--clr-green-t30) calc(l + var(--tone-t0)) c h);
+  --clr-green-t10: lch(from var(--clr-green-t30) calc(l + var(--tone-t10)) c h);
+  --clr-green-t20: lch(from var(--clr-green-t30) calc(l + var(--tone-t20)) c h);
+  --clr-green-t30: var(--clr-green);
+  --clr-green-t40: lch(from var(--clr-green-t30) calc(l + var(--tone-t40)) c h);
+  --clr-green-t50: lch(from var(--clr-green-t30) calc(l + var(--tone-t50)) c h);
+
+  /* Mint */
+  --clr-mint-t0: lch(from var(--clr-mint-t30) calc(l + var(--tone-t0)) c h);
+  --clr-mint-t10: lch(from var(--clr-mint-t30) calc(l + var(--tone-t10)) c h);
+  --clr-mint-t20: lch(from var(--clr-mint-t30) calc(l + var(--tone-t20)) c h);
+  --clr-mint-t30: var(--clr-mint);
+  --clr-mint-t40: lch(from var(--clr-mint-t30) calc(l + var(--tone-t40)) c h);
+  --clr-mint-t50: lch(from var(--clr-mint-t30) calc(l + var(--tone-t50)) c h);
+
+  /* Sage */
+  --clr-sage-t0: lch(from var(--clr-sage-t30) calc(l + var(--tone-t0)) c h);
+  --clr-sage-t10: lch(from var(--clr-sage-t30) calc(l + var(--tone-t10)) c h);
+  --clr-sage-t20: lch(from var(--clr-sage-t30) calc(l + var(--tone-t20)) c h);
+  --clr-sage-t30: var(--clr-sage);
+  --clr-sage-t40: lch(from var(--clr-sage-t30) calc(l + var(--tone-t40)) c h);
+  --clr-sage-t50: lch(from var(--clr-sage-t30) calc(l + var(--tone-t50)) c h);
+
+  /* Militar */
+  --clr-military-t0: lch(
+    from var(--clr-military-t30) calc(l + var(--tone-t0)) c h
+  );
+  --clr-military-t10: lch(
+    from var(--clr-military-t30) calc(l + var(--tone-t10)) c h
+  );
+  --clr-military-t20: lch(
+    from var(--clr-military-t30) calc(l + var(--tone-t20)) c h
+  );
+  --clr-military-t30: var(--clr-military);
+  --clr-military-t40: lch(
+    from var(--clr-military-t30) calc(l + var(--tone-t40)) c h
+  );
+  --clr-military-t50: lch(
+    from var(--clr-military-t30) calc(l + var(--tone-t50)) c h
+  );
+}
+
+/* ------------------------------------ */
+/*          Cálculos da UI              */
+/* ------------------------------------ */
+
+:root {
+  /* Cor principal */
+  --clr-accent-t0: lch(
+    from var(--clr-accent-base) calc(l + var(--accent-tone-t0)) c h
+  );
+  --clr-accent-t10: lch(
+    from var(--clr-accent-base) calc(l + var(--accent-tone-t10)) c h
+  );
+  --clr-accent-t20: lch(
+    from var(--clr-accent-base) calc(l + var(--accent-tone-t20)) c h
+  );
+  --clr-accent-t30: var(--clr-accent-base);
+  --clr-accent-t40: lch(
+    from var(--clr-accent-base) calc(l + var(--accent-tone-t40)) c h
+  );
+  --clr-accent-t50: lch(
+    from var(--clr-accent-base) calc(l + var(--accent-tone-t50)) c h
+  );
+  --clr-accent-gradient: linear-gradient(
+    to bottom,
+    var(--clr-accent-t20),
+    var(--clr-accent-t0)
+  );
+  --clr-accent-gradient-elevated: linear-gradient(
+    to bottom,
+    var(--clr-accent-t50),
+    var(--clr-accent-t30)
+  );
+
+  /* Texto */
+  --clr-text-muted: lch(
+    from currentColor calc(l + var(--text-muted-lightness)) c h
+  );
+  --clr-text-elevated: lch(
+    from currentColor calc(l + var(--text-elevated-lightness)) c h
+  );
+  --clr-link: var(--clr-text-elevated);
+
+  /* Fundos */
+  --clr-background-muted: lch(
+    from var(--clr-background) calc(l + var(--bg-muted-lightness)) c h
+  );
+  --clr-background-translucent: lch(
+    from var(--clr-background) l c h / var(--bg-translucent-alpha)
+  );
+  --clr-background-gradient: linear-gradient(
+    45deg,
+    var(--clr-background),
+    lch(
+      from var(--clr-background) calc(l + (var(--bg-elevated-lightness) * 0.8))
+        c h
+    )
+  );
+  --clr-background-gradient-btn: linear-gradient(
+    to bottom,
+    lch(from var(--clr-background) calc(l + var(--bg-elevated-lightness)) c h)
+      45%,
+    var(--clr-background) 55%,
+    lch(from var(--clr-background) calc(l + var(--bg-elevated-lightness)) c h)
+      90%
+  );
+
+  --clr-foreground: lch(
+    from var(--clr-background) calc(l + var(--bg-elevated-lightness))
+      calc(c + var(--bg-elevated-chroma)) h
+  );
+  --clr-foreground-translucent: lch(
+    from var(--clr-foreground) l c h / var(--bg-translucent-alpha)
+  );
+  --clr-foreground-gradient: linear-gradient(
+    to bottom,
+    color-mix(
+      in oklab,
+      var(--clr-foreground) var(--bg-gradient-mix),
+      lch(from var(--clr-foreground) calc(l + var(--bg-elevated-lightness)) c h)
+    ),
+    var(--clr-foreground)
+  );
+
+  --clr-backdrop: lch(
+    from var(--clr-background) calc(l + var(--bg-muted-lightness))
+      calc(c + var(--bg-elevated-chroma)) h
+  );
+  --clr-backdrop-translucent: lch(
+    from var(--clr-backdrop) l c h / var(--bg-translucent-alpha)
+  );
+  --clr-backdrop-gradient: linear-gradient(
+    to bottom,
+    color-mix(
+      in oklab,
+      var(--clr-backdrop) var(--bg-gradient-mix),
+      lch(from var(--clr-backdrop) calc(l + var(--bg-muted-lightness)) c h)
+    ),
+    var(--clr-backdrop)
+  );
+
+  --clr-img-bg: var(--clr-background);
+
+  /* Loader */
+  --clr-loader-bg: var(--clr-background);
+  --clr-loader-icon: var(--clr-text);
+
+  /* Bordas */
+  --clr-border-base: rgb(255, 255, 255);
+  --clr-border-muted: color-mix(
+    in lch,
+    var(--clr-border-base) var(--border-muted-opacity),
+    transparent
+  );
+  --clr-border: color-mix(
+    in lch,
+    var(--clr-border-base) var(--border-opacity),
+    transparent
+  );
+  --clr-border-elevated: color-mix(
+    in lch,
+    var(--clr-border-base) var(--border-elevated-opacity),
+    transparent
+  );
+}
+
+/* ----------------------------------------------
+ * Responsividade para telas menores
+ * ---------------------------------------------- */
+
+@media (max-width: 1024px) {
+  :root {
+    --img-sm-width: round(up, calc(var(--main-width) * 0.25), 1px);
+  }
+}
+
+@media (max-width: 770px) {
+  :root {
+    --font-size: 14px;
+    --padding-header: calc(var(--gap-md) * 0.5);
+    --img-fav-row-width: 100%;
+    --img-sm-width: round(up, calc(var(--main-width) * 0.4), 1px);
+  }
+}

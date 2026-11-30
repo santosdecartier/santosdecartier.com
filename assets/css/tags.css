@@ -1,0 +1,75 @@
+.tags {
+  display: flex;
+  gap: var(--gap-xs);
+  flex-wrap: wrap;
+  font-size: 0.84em;
+  padding: 0;
+}
+
+.tags .tag-wrapper {
+  --clr-tag: var(--clr-text);
+  --tag-ponta-width: 1em;
+
+  color: var(--clr-tag);
+  /* background: color-mix(in lch, var(--clr-tag) 25%, transparent); */
+  background: lch(
+    from var(--clr-tag) calc(l - (var(--text-elevated-lightness) * 2)) c h
+  );
+  padding: var(--padding-tags);
+  padding-left: calc(
+    var(--tag-ponta-width) + calc(var(--gap-md) * 0.533)
+  ) !important;
+  border-radius: var(--border-radius-xs);
+  outline: 0;
+
+  display: inline-block;
+  font-size: inherit;
+  font-family: inherit;
+
+  transition: var(--cubic-bezier) var(--transition-time-normal);
+
+  clip-path: polygon(
+    0 50%,
+    var(--tag-ponta-width) 0,
+    100% 0,
+    100% 100%,
+    var(--tag-ponta-width) 100%
+  );
+}
+
+.tags .tag-wrapper:focus-visible {
+  outline: var(--border-width, 1px) solid var(--clr-border);
+  outline-offset: 2px;
+}
+
+.tags a.tag-wrapper:any-link {
+  color: var(--clr-tag);
+  text-decoration: none;
+}
+
+.tags .tag-wrapper:has(.tag.muted) {
+  --clr-tag: var(--clr-text-muted);
+}
+
+.tags span.tag {
+  display: block;
+  white-space: nowrap;
+  transition: inherit;
+  user-select: none;
+}
+
+/* Tags especiais */
+
+.tags .tag-wrapper:has(.tag-visto-no-cinema) {
+  --clr-tag: var(--clr-accent-t30);
+
+  & > .tag-visto-no-cinema.icone {
+    --svg: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1wb3Bjb3JuLWljb24gbHVjaWRlLXBvcGNvcm4iPjxwYXRoIGQ9Ik0xOCA4YTIgMiAwIDAgMCAwLTQgMiAyIDAgMCAwLTQgMCAyIDIgMCAwIDAtNCAwIDIgMiAwIDAgMC00IDAgMiAyIDAgMCAwIDAgNCIvPjxwYXRoIGQ9Ik0xMCAyMiA5IDgiLz48cGF0aCBkPSJtMTQgMjIgMS0xNCIvPjxwYXRoIGQ9Ik0yMCA4Yy41IDAgLjkuNC44IDFsLTIuNiAxMmMtLjEuNS0uNyAxLTEuMiAxSDdjLS42IDAtMS4xLS40LTEuMi0xTDMuMiA5Yy0uMS0uNi4zLTEgLjgtMVoiLz48L3N2Zz4=");
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .tags .tag-wrapper:hover {
+    filter: brightness(1.2);
+  }
+}

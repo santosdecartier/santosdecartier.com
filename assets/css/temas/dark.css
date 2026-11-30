@@ -1,0 +1,49 @@
+/* ------------------------------------ */
+/*             Escuro/Dark              */
+/* ------------------------------------ */
+
+:root[data-theme="dark"] {
+  /* ---------------------------------- */
+  /*               Base                 */
+  /* ---------------------------------- */
+
+  /* Cor principal */
+  --clr-accent-base: var(--clr-red);
+
+  /* Texto */
+  --clr-text: rgb(159, 173, 189);
+
+  /* Fundos */
+  --clr-background: var(--clr-black-t0);
+
+  /* ---------------------------------- */
+  /*              Paleta                */
+  /* ---------------------------------- */
+
+  --clr-black-t0: rgb(18, 18, 18);
+  --clr-white: rgb(216, 216, 216);
+
+  --clr-yellow: #d2d164;
+  --clr-beige: rgb(192, 178, 145);
+  --clr-orange: #c8993e;
+  --clr-red: #cd407f;
+  --clr-pink: #d86db6;
+  --clr-purple: #442d7d;
+  --clr-blue: #6acce8;
+  --clr-cyan: #7cd7f0;
+  --clr-emerald: #3ba353;
+  --clr-green: #2f833f;
+  --clr-mint: rgb(144, 233, 192);
+  --clr-sage: rgb(190, 228, 210);
+  --clr-military: rgb(70, 88, 80);
+
+  /* ---------------------------------- */
+  /*    ConfiguraÃ§Ã£o (Opcional)         */
+  /* ---------------------------------- */
+
+  --text-muted-lightness: -18;
+  --bg-elevated-chroma: 0;
+  --bg-elevated-lightness: 8;
+  --bg-muted-lightness: -12;
+  --border-opacity: 14%;
+}

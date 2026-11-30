@@ -1,0 +1,19 @@
+.gallery-thumb {
+  position: relative;
+  gap: 0;
+}
+
+span.software.icone {
+  --icon-size: 1.4em;
+}
+
+.gallery-item-medias.masonry {
+  column-width: var(--img-sm-width);
+  column-count: 1;
+}
+
+.galeria-sidebar {
+  gap: var(--gap-md);
+  display: flex;
+  flex-direction: column;
+}

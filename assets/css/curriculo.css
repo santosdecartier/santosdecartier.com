@@ -1,0 +1,246 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap");
+
+.esconderCurriculo {
+  display: none;
+}
+
+.toc-wrapper {
+  display: none;
+}
+
+#curriculo-header {
+  display: block;
+  top: var(--gap-md);
+}
+
+.resume ul {
+  column-count: 1 !important;
+  list-style: none;
+  padding: 0;
+
+  & li {
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+.resume > section > ul > li {
+  margin-bottom: var(--gap-sm);
+}
+
+strong.titulo {
+  font-weight: normal;
+}
+
+nav.table-of-contents {
+  width: 100%;
+  display: flex;
+  flex-wrap: nowrap;
+  gap: var(--gap-md);
+  margin-top: var(--gap-md);
+  font-size: 0.9em;
+  white-space: nowrap;
+}
+
+.header-title {
+  display: flex;
+  justify-content: space-between;
+
+  & > * {
+    border: none !important;
+  }
+}
+
+.header-info {
+  display: flex;
+  gap: var(--gap-md);
+}
+
+#header-actions {
+  display: flex;
+  gap: var(--gap-sm);
+  justify-content: space-between;
+
+  & > * {
+    display: inline-flex;
+    vertical-align: center;
+    align-items: center;
+    gap: var(--gap-xs);
+    margin: 0;
+  }
+}
+
+.language-switch > .icone {
+  --icon-size: 1.24rem;
+}
+
+@media screen and (max-width: 770px) {
+  nav.table-of-contents {
+    display: none;
+  }
+
+  .header-info {
+    flex-direction: column;
+    gap: var(--gap-xs);
+  }
+}
+
+/* ----------------------------------------------
+ * Impressão
+ * ---------------------------------------------- */
+
+@media print {
+  :root[data-theme="light"] {
+    --clr-background: #fff;
+    --clr-text: #444;
+    --clr-text-muted: #777;
+
+    --font-family-body: "IBM Plex Sans", sans-serif;
+    --font-family-heading: "IBM Plex Serif", serif;
+
+    --font-size: 14px;
+
+    --padding-main: 8px;
+  }
+
+  @page {
+    margin: 21mm 18mm 18mm 18mm;
+    size: A4;
+  }
+
+  * {
+    -webkit-print-color-adjust: exact !important;
+    color-adjust: exact !important;
+  }
+
+  html {
+    color-scheme: light;
+  }
+
+  .header-info {
+    justify-content: space-between;
+  }
+
+  section.separador {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .header-content a:any-link::after {
+    display: none !important;
+  }
+
+  article.mainContent > *:not(.resume) {
+    display: none !important;
+  }
+
+  #container:has(.resume) {
+    max-width: none;
+  }
+
+  #container:has(.resume) > main > .mainContent {
+    padding: 0;
+    background: var(--clr-background) !important;
+    line-height: normal;
+  }
+
+  .esconderPdf,
+  .esconderCurriculo {
+    display: none !important;
+  }
+
+  a {
+    color: inherit;
+  }
+
+  .resume-header .header-content {
+    flex-direction: column-reverse;
+  }
+
+  .resume-header {
+    margin-bottom: 0;
+    padding-bottom: 1em;
+  }
+
+  .resume-header h1,
+  .resume-header h2 {
+    font-size: 1.85em;
+  }
+
+  .resume-header .resume-contact {
+    justify-content: space-between;
+  }
+
+  .resume-header .resume-contact span {
+    font-size: 0.75em;
+  }
+
+  .resume-header .resume-contact a {
+    text-decoration: none;
+  }
+
+  .resume .page-section {
+    break-inside: avoid-page;
+  }
+
+  .resume .page-section::before {
+    display: none;
+  }
+
+  .resume .page-section h2:first-child {
+    font-size: 1.1em;
+  }
+
+  .resume .page-section h3 {
+    margin-bottom: 0.32px;
+    font-size: 0.9em;
+  }
+
+  .resume .page-section ul li {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .resume .page-section ul li p {
+    margin: 0.3em 0 0.8em;
+    font-size: 0.85em;
+    line-height: 1.3;
+  }
+
+  .resume .page-section ul li time {
+    font-size: 0.7em;
+  }
+
+  .resume .page-section ul li address {
+    margin: 0;
+    font-size: 0.75em;
+  }
+
+  .resume .page-section--knowledge .conhecimentos-conteudo {
+    font-size: 0.85em;
+    display: flex;
+    flex-direction: row;
+    gap: 2em;
+  }
+
+  .resume .page-section--knowledge .conhecimentos-conteudo section {
+    gap: 6px;
+  }
+
+  .resume .page-section--knowledge section h3 {
+    font-size: 0.75em;
+  }
+
+  .resume .page-section--knowledge section ul li {
+    margin-bottom: 0.3rem;
+    font-size: 0.85em;
+  }
+
+  .resume h1,
+  .resume h2,
+  .resume h3 {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+}

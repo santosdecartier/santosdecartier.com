@@ -1,0 +1,24 @@
+/* Atributos */
+
+.char-stat-row {
+  display: grid;
+  grid-template-columns: 100px 1fr 28px;
+  align-items: center;
+  gap: var(--gap-xs);
+}
+
+.char-stat-label {
+  text-align: right;
+}
+
+.char-stat-bar {
+  height: 20px;
+  border: var(--border-width, 1px) solid var(--clr-border);
+  background: var(--clr-foreground);
+}
+
+.char-stat-bar > span {
+  display: block;
+  height: 100%;
+  background: var(--clr-text-muted);
+}

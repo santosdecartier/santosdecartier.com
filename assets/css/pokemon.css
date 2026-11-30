@@ -1,0 +1,412 @@
+.textShadow {
+  --outline-color: #888;
+}
+
+/* Hall da Fama */
+
+section.liga {
+  overflow: hidden;
+}
+
+section.liga .liga-item-sprites {
+  height: calc(
+    var(--gap-sm) + var(--sprite-size) +
+      (var(--gap-h-liga) * (var(--sprite-count) / 2))
+  );
+  position: relative;
+
+  &:has(img[src*="hg"]) {
+    --sprite-size: 80px;
+    --gap-w-liga: -7px;
+    --gap-h-liga: 7px;
+    --sprite-count: 7;
+  }
+  &:has(img[src*="fr"]) {
+    --sprite-size: 64px;
+    --gap-w-liga: 1px;
+    --gap-h-liga: 9px;
+    --sprite-count: 7;
+  }
+
+  & .liga-sprite {
+    --liga-y-step: min(
+      calc(sibling-index() - 1),
+      calc(sibling-count() - sibling-index())
+    );
+
+    min-height: var(--sprite-size);
+    width: var(--sprite-size);
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+
+    position: absolute;
+    top: calc(var(--gap-h-liga) * var(--liga-y-step));
+    z-index: var(--liga-y-step);
+    left: calc(
+      ((var(--sprite-size) + var(--gap-w-liga)) * (var(--liga-nth-child) - 1)) *
+        0.65
+    );
+
+    & > img {
+      image-rendering: pixelated;
+      transition: var(--transition-time-normal) var(--cubic-bezier);
+    }
+
+    &:nth-child(2) {
+      --liga-nth-child: 2;
+    }
+
+    &:nth-child(3) {
+      --liga-nth-child: 3;
+    }
+
+    &:nth-child(4) {
+      --liga-nth-child: 4;
+    }
+
+    &:nth-child(5) {
+      --liga-nth-child: 5;
+    }
+
+    &:nth-child(6) {
+      --liga-nth-child: 6;
+    }
+
+    &:nth-child(7) {
+      --liga-nth-child: 7;
+    }
+  }
+}
+
+/* Seção de Shinies */
+
+.shinies {
+  --zoom: 2.7;
+
+  & .shinies-box {
+    zoom: var(--zoom);
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: calc(2px * var(--zoom));
+    outline: 2px double;
+    image-rendering: pixelated;
+    justify-content: space-evenly;
+
+    & > div.shiny-sprite {
+      display: flex;
+      align-items: last baseline;
+      filter: drop-shadow(1px 1px 0 rgb(0, 0, 0, 0.5));
+    }
+  }
+
+  & :focus-within > img,
+  & :focus-within::before {
+    transform: translateY(-4px);
+  }
+
+  & .outline {
+    --outline-width: calc(1px / var(--zoom));
+  }
+}
+
+.shinies .shinies-jogo {
+  max-width: 424px;
+  margin: 0 auto;
+
+  &:first-of-type .shinies-box {
+    background: url("../img/pokemon/box-bg-1-pattern.gif") repeat;
+  }
+  &:nth-of-type(2) .shinies-box {
+    background: url("../img/pokemon/box-bg-2-pattern.gif") repeat;
+  }
+  &:nth-of-type(3) .shinies-box {
+    background: url("../img/pokemon/box-bg-3-pattern.gif") repeat;
+  }
+  &:nth-of-type(4) .shinies-box {
+    background: url("../img/pokemon/box-bg-4-pattern.gif") repeat;
+  }
+}
+
+.shinies h3 {
+  font-size: 1em;
+  text-align: center;
+  font-family: var(--font-sans);
+  margin: revert;
+}
+
+/* Classe .shiny-sprite, todo sprite de shiny */
+
+.shiny-sprite {
+  position: relative;
+}
+
+.shiny-sprite::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: var(--liga-nth-child, 2);
+  pointer-events: none;
+  opacity: 0;
+  background: linear-gradient(
+    100deg,
+    rgba(255, 255, 255, 0) 43%,
+    rgba(255, 255, 255, 0.9) 50%,
+    rgba(255, 255, 255, 0) 57%
+  );
+  background-repeat: no-repeat;
+  background-size: 240% 100%;
+  background-position: -100% 0;
+  mask-image: var(--shiny-mask);
+  mask-repeat: no-repeat;
+  mask-mode: alpha;
+  mask-size: contain;
+  mask-position: bottom;
+}
+
+.shiny-sprite:focus-within::before {
+  animation: shine 1s var(--cubic-bezier);
+}
+
+.shiny-sprite > img {
+  display: block;
+  transition: transform var(--transition-time-normal) var(--cubic-bezier-fast);
+}
+
+@keyframes shine {
+  0% {
+    background-position: 0% 0;
+    opacity: 0;
+  }
+
+  20% {
+    opacity: 1;
+  }
+
+  100% {
+    background-position: 100% 0;
+    opacity: 0;
+  }
+}
+
+/* Cartão */
+
+.pkmn-card-wrapper.card-wrapper {
+  width: fit-content;
+  height: fit-content;
+  border-radius: 10px;
+}
+
+.pkmn-card {
+  width: 256px !important;
+  height: 168px;
+  image-rendering: pixelated;
+  background: url("../img/pokemon/card/card-bg-front-v2.gif") no-repeat;
+  background-size: contain;
+  mask-image: url("../img/pokemon/card/card-bg-front-v2.gif");
+  mask-size: contain;
+}
+
+.pkmn-card:is(.align-right, .align-left, .align-center) {
+  max-width: unset;
+}
+
+.pkmn-card .trainer-wrapper {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  aspect-ratio: 1 / 1;
+  width: 80px;
+  height: 80px;
+  filter: drop-shadow(1px 1px);
+}
+
+.pkmn-card {
+  & img {
+    position: absolute;
+    top: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  img.trainer {
+    left: 50%;
+  }
+
+  &:not(:has(img.poke-follower)) {
+    img.trainer {
+      left: 50%;
+    }
+  }
+
+  &:has(img.poke-follower) {
+    img.trainer {
+      left: calc(50% - 2px);
+      z-index: 8;
+    }
+
+    img.poke-follower {
+      left: calc(50% + 18px);
+      z-index: 7;
+    }
+  }
+}
+
+.pkmn-card .pkmn-card-nome {
+  position: relative;
+  top: 28px;
+  left: 24px;
+  font-family: var(--font-sans);
+  font-size: 10px;
+  color: #bbb;
+  text-shadow: 1px 1px 0 lch(from #bbb calc(l - 25) c h);
+  display: inline-flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 128px;
+}
+
+.pkmn-card .pkmn-card-slots {
+  display: grid;
+  grid-template-columns: repeat(3, 42px);
+  gap: 2px;
+  position: relative;
+  top: 32px;
+  left: 21px;
+  width: fit-content;
+}
+
+.pkmn-card .pkmn-card-slot {
+  position: relative;
+  width: 42px;
+  height: 27px;
+  background: url("../img/pokemon/card/card-bg-front-box.gif") no-repeat;
+  overflow: hidden;
+  mask-image: url("../img/pokemon/card/card-bg-front-box.gif");
+  mask-size: contain;
+
+  &::after {
+    background: url("../img/pokemon/card/card-bg-front-box-border.gif")
+      no-repeat;
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    user-select: none;
+    pointer-events: none;
+  }
+
+  & img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    &[src*="froslass"] {
+      top: 21px;
+    }
+
+    &[src*="gigalith"] {
+      top: 26px;
+      left: 24px;
+    }
+
+    &[src*="mawile"] {
+      left: 9px;
+    }
+
+    &[src*="weavile"] {
+      top: 12px;
+      left: 23px;
+    }
+
+    &[src*="gliscor"] {
+      top: 17px;
+    }
+
+    &[src*="lucario"] {
+      top: 25px;
+    }
+
+    &[src*="bisharp"] {
+      top: 31px;
+      left: 24px;
+    }
+
+    &[src*="corviknight"] {
+      top: 27px;
+      left: 32px;
+    }
+  }
+}
+
+/* TCG */
+
+.masonry > .tcg-card {
+  border-radius: 18px;
+}
+
+.masonry > .tcg-card :where(figure, .img-wrapper, img) {
+  border-radius: inherit !important;
+}
+
+.masonry.masonry-smaller > .tcg-card {
+  border-radius: 9px;
+}
+
+.masonry > .tcg-card > .card > figure {
+  width: 100%;
+  display: flex;
+}
+
+@media (max-width: 770px) {
+  section.liga .liga-item-sprites {
+    height: calc(var(--gap-sm) + var(--sprite-size));
+    transform: scale(0.75);
+
+    &.liga-sprite {
+      top: 0;
+    }
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  section.liga .liga-item-sprites .liga-sprite:hover > img,
+  section.liga .liga-item-sprites .liga-sprite:hover::before {
+    animation-name: bounce;
+    animation-duration: 0.7s;
+    animation-timing-function: var(--cubic-bezier);
+  }
+
+  .shinies-box :hover > img,
+  .shinies-box :hover::before {
+    transform: translateY(-4px);
+  }
+
+  .shiny-sprite:hover::before {
+    animation: shine 1s var(--cubic-bezier);
+  }
+
+  .pkmn-card .pkmn-card-slot:hover img {
+    transition: filter var(--transition-time-normal) var(--cubic-bezier);
+    --outline-width: 1px;
+    --outline-color: var(--clr-foreground);
+
+    filter: drop-shadow(
+        var(--outline-width) var(--outline-width) 0 var(--outline-color)
+      )
+      drop-shadow(
+        calc(var(--outline-width) * -1) calc(var(--outline-width) * -1) 0
+          var(--outline-color)
+      )
+      drop-shadow(
+        calc(var(--outline-width) * -1) var(--outline-width) 0
+          var(--outline-color)
+      )
+      drop-shadow(
+        var(--outline-width) calc(var(--outline-width) * -1) 0
+          var(--outline-color)
+      );
+  }
+}

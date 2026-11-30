@@ -1,0 +1,39 @@
+/* ----------------------------------------------
+ * Notificações globais
+ * ---------------------------------------------- */
+
+#site-notification {
+  max-width: min(24rem, calc(100vw - 32px));
+  position: fixed;
+  right: var(--gap-md);
+  bottom: var(--gap-md);
+  padding: 0.8rem 1.7rem;
+  background: var(--clr-foreground);
+  color: var(--clr-box-text, var(--clr-text));
+  border-left: 0.5em solid var(--clr-green-t30);
+  outline: var(--border-width, 1px) solid var(--clr-border-muted);
+  border-radius: var(--border-radius-sm);
+  font-family: inherit;
+  font-size: 1.1em;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(var(--gap-md));
+  transition:
+    opacity 0.3s,
+    transform 0.3s;
+  z-index: 750;
+  word-break: break-word;
+}
+
+#site-notification.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+#site-notification.is-error {
+  border-left-color: var(--clr-red-t30);
+}
+
+#site-notification.is-success {
+  border-left-color: var(--clr-green-t30);
+}

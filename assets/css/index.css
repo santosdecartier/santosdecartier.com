@@ -1,0 +1,78 @@
+div#container main > article > pre:first-of-type code {
+  margin: 0 auto 12px auto;
+  overflow: hidden;
+  font-size: clamp(0.4em, 1vw, 1em);
+  white-space: pre;
+  pointer-events: none;
+  background: transparent;
+  padding: 0;
+  width: fit-content;
+  max-height: unset;
+}
+
+div#container:has(> pre:first-of-type code) {
+  & #subtitulo,
+  #tituloPagina {
+    display: none;
+  }
+}
+
+h1#tituloPagina.homeTitle {
+  font-family: var(--font-family-site-title);
+  font-size: 4rem;
+  text-transform: lowercase;
+}
+
+#container main .mainHeader {
+  min-height: 50vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* main:has(.imgPrincipal:not(.bgImgPrincipal)) h1#tituloPagina.homeTitle {
+  margin-top: -1.4em;
+} */
+
+.ultimosLogs-lista {
+  padding-left: 0;
+  list-style-type: none;
+  white-space: nowrap;
+}
+
+a.btn[href*="guestbook"] {
+  width: 100%;
+  text-align: center;
+}
+
+@media (max-width: 1024px) {
+  div#container main > article > pre:first-of-type code {
+    width: fit-content;
+    margin: 0 auto;
+  }
+
+  h1#tituloPagina.homeTitle {
+    font-size: 3rem;
+  }
+}
+
+@media (max-width: 770px) {
+  h1#tituloPagina.homeTitle {
+    font-size: 32px;
+  }
+
+  .ultimosLogs-lista-titulo {
+    max-width: 100%;
+    display: inline-block;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  div#container main > article > pre:first-of-type code:hover {
+    box-shadow: none;
+    cursor: default;
+  }
+}

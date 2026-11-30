@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html data-theme="dark" lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta content="width=device-width,initial-scale=1" name="viewport">
+  <title>santosdecartier</title>
+  <!--
+
+
+         ______
+        /  >   フ
+       |  _   _|
+      /` ミ__xノ
+     /  /    |
+    /  (     )
+  _|    | | |
+ /_|    | | |
+|( \____\_)_)
+\二二つ
+-->
+  <meta content="Meu nome é Guilherme e este é o meu site. Eu sou um estudante do primeiro período de ciência da computação, desenvolvedor em formação e…" name="description">
+  <meta content="santosdecartier" property="og:title">
+  <meta content="website" property="og:type">
+  <meta content="index.html" property="og:url">
+  <meta content="assets/img/avatar/kaira.jpg" property="og:image">
+  <meta content="Meu nome é Guilhreme e este é o meu site. Eu sou um estudante do primeiro período de ciência da computação, desenvolvedor em formação e..." property="og:description">
+
+  <link href="assets/img/favicon/favicon-96x967eb7.png?v=20260828" rel="icon" sizes="96x96" type="image/png">
+  <link href="assets/img/favicon/favicon7eb7.svg?v=20260828" rel="icon" type="image/svg+xml">
+  <link href="assets/img/favicon/favicon7eb7.ico?v=20260828" rel="shortcut icon">
+  <link href="assets/img/favicon/apple-touch-icon7eb7.png?v=20260828" rel="apple-touch-icon" sizes="180x180">
+  <meta content="santosdecartier" name="apple-mobile-web-app-title">
+  <link href="assets/img/favicon/site7eb7.webmanifest?v=20260828" rel="manifest">
+  <link href="index.html" rel="canonical">
+  <link href="https://fonts.gstatic.com/" rel="preconnect" crossorigin="">
+
+  <link href="assets/css/style.css" rel="stylesheet">
+  <link href="assets/css/variaveis.css" rel="stylesheet">
+  <link href="assets/css/fonts.css" rel="stylesheet">
+  <link href="assets/css/icones.css" rel="stylesheet">
+  <link href="assets/css/animations.css" rel="stylesheet">
+  <link href="assets/css/modal.css" rel="stylesheet">
+  <link href="assets/css/forms.css" rel="stylesheet">
+  <link href="assets/css/cards.css" rel="stylesheet">
+  <link href="assets/css/backlinks.css" rel="stylesheet">
+  <link href="assets/css/site-notification.css" rel="stylesheet">
+  <link href="assets/css/temas/dark.css" rel="stylesheet">
+  <link href="assets/css/index.css" rel="stylesheet">
+  <link href="assets/css/mudancas-recentes.css" rel="stylesheet">
+  <link href="assets/css/miniblog.css" rel="stylesheet">
+
+  <style>
+  .bgImg {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background: url("assets/img/dither/home-header-dither-large-duotone.png") center / cover no-repeat;
+    image-rendering: pixelated;
+    mix-blend-mode: screen;
+    opacity: 0.18;
+    mask: none;
+  }
+
+  .page-header,
+  #container-wrapper {
+    position: relative;
+    z-index: 1;
+  }
+</style>
+</head>
+<body class="halftone-bg gradient-bg">
+  <div class="bgImg"></div>
+  <div class="bayer-container"></div>
+  <div class="halftone-container">
+    <div class="halftone-bg"></div>
+  </div>
+
+  <header class="page-header">
+    <div class="page-header-container">
+      <section class="page-header-top">
+        <input id="menu-checkbox" type="checkbox">
+        <div class="menu-toggle-wrapper">
+          <label class="btn" for="menu-checkbox" id="menu-toggle">
+            <div class="expanding-circles">
+              <!-- Initial 6 circles -->
+              <div class="circle"></div>
+              <div class="circle"></div>
+              <div class="circle"></div>
+              <div class="circle"></div>
+              <div class="circle"></div>
+              <div class="circle"></div>
+              <!-- Extra 6 circles that appear during animation -->
+              <div class="circle extra"></div>
+              <div class="circle extra"></div>
+              <div class="circle extra"></div>
+              <div class="circle extra"></div>
+              <div class="circle extra"></div>
+              <div class="circle extra"></div>
+            </div>
+          </label>
+        </div>
+        <a href="index.html" class="btn header-logo no-select">
+          <span id="header-site-title">santos de cartier</span>
+        </a>
+      </section>
+
+      <section class="page-header-content">
+        <hr>
+        <nav data-tag="portfolio">
+          <h2>Portfolio</h2>
+          <a href="programacao/index.html" class="btn">Programação</a>
+          <a href="curriculo/index.html" class="btn">Currículo</a>
+        </nav>
+        <hr>
+        <nav data-tag="site">
+          <h2>Site</h2>
+          <a href="fotografia/index.html" class="btn">Fotografia</a>
+        </nav>
+        <hr>
+        <nav data-tag="extra">
+          <h2>Extra</h2>
+          <a href="favoritos/index.html" class="btn">Gostos</a>
+          
+        </nav>
+      </section>
+    </div>
+  </header>
+
+  <div id="container-wrapper">
+    <div id="container">
+      <main data-toc="false">
+        <article class="mainHeader">
+          <section class="tituloPagina-section">
+            <h1 class="homeTitle" id="tituloPagina">Santos de Cartier</h1>
+          </section>
+        </article>
+
+        <article class="mainContent">
+          <section class="box-wrapper">
+            <div class="box">
+              <p>Meu nome é Guilherme e este é o meu site.</p>
+              <p>Eu sou um estudante do primeiro período de ciência da computação, <a href="curriculo/index.html">dev em formação</a> e sou apaixonado por tecnologia e pelo mundo digital.
+              Sempre tive interesse em sites e estilização; estudo regularmente desenvolvimento web e lógica de programação, e em breve pretendo me especializar ainda mais nessas áreas.</p>
+              <p>Lançado em 2026, este site foi inicialmente criado com o propósito de ser um portfólio para o meu trabalho em "Introdução à Computação". Eventualmente pretendo expandir as raízes desse site e transformá-lo em uma espécie de "blog pessoal".</p>
+              
+            </div>
+          </section>
+
+          <div class="scrollX" aria-label="Lista de projetos">
+            <ul class="projetosLista scrollX-content" aria-label="Projetos em destaque">
+              <li class="projeto">
+                <figure>
+                  <a  href="programacao/index.html">
+                    <div class="img-wrapper">
+                      <img alt="ilustrativo" class="square" src="assets/img/dither/index/icons/ciberespaco-dither-small-color.png" tooltip="Programação">
+                    </div>
+                  </a>
+                  <figcaption>
+                    <a href="programacao/index.html" aria-label="Abrir Programação"><span class="projeto-item-titulo">Programação</span> </a>
+                    <span class="projeto-item-desc">Desenvolvimento.</span>
+                  </figcaption>
+                </figure>
+              </li>
+
+              <li class="projeto">
+                <figure>
+                  <a href="curriculo/index.html">
+                    <div class="img-wrapper">
+                      <img alt="currículo" class="square" src="assets/img/dither/index/icons/curriculo-dither-small-color.png" tooltip="Currículo">
+                    </div>
+                  </a>
+                  <figcaption>
+                    <a href="curriculo/index.html" aria-label="Abrir Currículo"><span class="projeto-item-titulo">Currículo</span> </a>
+                    <span class="projeto-item-desc">Minha formação, experiência e habilidades.</span>
+                  </figcaption>
+                </figure>
+              </li>
+
+              <li class="projeto">
+                <figure>
+                  <a href="miniblog/index.html"> 
+                    <div class="img-wrapper">
+                      <img alt="Twitter pirata" class="square" src="assets/img/dither/index/icons/arte-dither-small-color.png" tooltip="Twitter pirata">
+                    </div>
+                  </a>
+                  <figcaption>
+                    <a href="miniblog/index.html" aria-label="Entrar na mente"><span class="projeto-item-titulo">Twitter pirata</span> </a>
+                    <span class="projeto-item-desc">outros...</span>
+                  </figcaption>
+                </figure>
+              </li>
+
+              <li class="projeto">
+                <figure>
+                  <a href="fotografia/index.html">
+                    <div class="img-wrapper">
+                      <img alt="Fotografia" class="square" src="assets/img/dither/index/icons/fotografia-dither-small-color.png" tooltip="Fotografia">
+                    </div>
+                  </a>
+                  <figcaption>
+                    <a href="fotografia/index.html" aria-label="Abrir Fotografia"><span class="projeto-item-titulo">Fotografia</span> </a>
+                    <span class="projeto-item-desc">Fotografias meramente ilustrativas.</span>
+                  </figcaption>
+                </figure>
+              </li>
+
+              <li class="projeto">
+                <figure>
+                  <a href="favoritos/index.html">
+                    <div class="img-wrapper">
+                      <img alt="Gostos" class="square" src="assets/img/dither/index/icons/design-dither-small-color.png" tooltip="Gostos">
+                    </div>
+                  </a>
+                  <figcaption>
+                    <a href="favoritos/index.html" aria-label="Abrir Currículo"><span class="projeto-item-titulo">Gostos</span> </a>
+                    <span class="projeto-item-desc">Meus favoritos sz.</span>
+                  </figcaption>
+                </figure>
+              </li>
+
+              <li class="projeto">
+                <figure>
+                  <a href="licenca/index.html">
+                    <div class="img-wrapper">
+                      <img alt="Créditos e licença" class="square" src="assets/img/dither/index/icons/nausicaa-1-dither-large-color.png" tooltip="Licença">
+                    </div>
+                  </a>
+                  <figcaption>
+                    <a href="licenca/index.html" aria-label="Abrir licença"><span class="projeto-item-titulo">Licença e Créditos</span> </a>
+                    <span class="projeto-item-desc">Licença e Créditos.</span>
+                  </figcaption>
+                </figure>
+              </li>
+
+            </ul>
+          </div>
+
+          <div class="col colTwo">
+            <a href="miniblog/index.html">
+              <section class="box-wrapper" id="miniblog-widget">
+                <div class="box">
+                  <div id="miniblog-widget-content">
+                    <section class="miniblog-header">
+                      <figure>
+                        <div class="img-wrapper">
+                          <img alt="" class="square avatar medium miniblog-avatar palette-duotone" src="assets/img/dither/avatar/kaira-dither-miniblog-avatar-md-64-duotone.png">
+                        </div>
+                      </figure>
+                      <div class="miniblog-info">
+                        <div class="miniblog-meta">
+                          <span class="miniblog-autor">@santosdecartier</span> · <small class="miniblog-data">SEG 09.11.2026 13:40 BRT</small>
+                        </div>
+                        <section class="box-wrapper child muted marquee miniblog-musica no-fade">
+                          <div class="box">
+                            <span class="marquee-content">
+                              <span class="icone miniblog-musica-titulo">Ohta-San - Chotto Matte Kudasai</span>
+                            </span>
+                          </div>
+                        </section>
+                      </div>
+                    </section>
+                    <section class="box-wrapper child muted balao balao-baixo miniblog-conteudo">
+                      <div class="box">
+                        <section class="miniblog-texto">
+                          <p>Tenho estudado bastante para as provas do fim de semestre. Tenho ficado no limite, mas tem sido muito gratificante chegar até aqui.</p>
+                        </section>
+                      </div>
+                    </section>
+                  </div>
+                </div>
+              </section>
+            </a>
+          </div>
+        </article>
+      </main>
+    </div>
+
+    <footer class="col page-footer">
+      <div class="page-footer-top-esq">
+        <div class="footer-links">
+          <span><a href="index.html">Home</a></span>
+        </div>
+        <div class="page-footer-info">
+          © 2026- <a href="index.html"><span class="footer-site-title">santosdecartier</span></a>
+        </div>
+      </div>
+      <div class="page-footer-top-dir">
+        <div class="footer-webrings">
+            
+          </a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <dialog class="modal" id="image-modal">
+    <div class="modal-container">
+      <div class="modal-body">
+        <figure>
+          <div class="img-wrapper">
+            <img alt="">
+          </div>
+        </figure>
+      </div>
+      <button aria-label="Imagem anterior" type="button" data-prev="">
+        <span class="icone iconeChevronLeft"></span>
+      </button>
+      <button aria-label="Fechar" type="button" data-close="">
+        <span class="icone iconeFechar"></span>
+      </button>
+      <button aria-label="Próxima imagem" type="button" data-next="">
+        <span class="icone iconeChevronRight"></span>
+      </button>
+    </div>
+  </dialog>
+
+  <script src="assets/js/preloader.js" defer=""></script>
+  <script src="assets/js/site-notification.js" defer=""></script>
+  <script src="assets/js/copiar-clipboard.js" defer=""></script>
+  <script src="assets/js/backlinks-loader.js" defer=""></script>
+  <script src="assets/js/modal-core.js" defer=""></script>
+  <script src="assets/js/scrollX.js" defer=""></script>
+  <script src="assets/js/form-controls.js"></script>
+  <script src="assets/js/tooltips.js" defer=""></script>
+  <script src="assets/js/sazonais.js" defer=""></script>
+</body>
+</html>

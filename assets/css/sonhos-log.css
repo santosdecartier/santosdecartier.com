@@ -1,0 +1,101 @@
+:root {
+  --font-family-heading: var(--font-typewriter);
+}
+
+#dream-count.icone::before {
+  --svg: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLW1vb24taWNvbiBsdWNpZGUtbW9vbiI+PHBhdGggZD0iTTIwLjk4NSAxMi40ODZhOSA5IDAgMSAxLTkuNDczLTkuNDcyYy40MDUtLjAyMi42MTcuNDYuNDAyLjgwM2E2IDYgMCAwIDAgOC4yNjggOC4yNjhjLjM0NC0uMjE1LjgyNS0uMDA0LjgwMy40MDEiLz48L3N2Zz4=");
+}
+
+figure img.imgPrincipal {
+  animation: breathing 8s ease-in-out infinite;
+  transform-origin: bottom;
+}
+
+/* Calendar */
+#calendar-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin: 12px 0;
+  user-select: none;
+
+  & span#current-month-year {
+    width: 200px;
+    text-align: center;
+  }
+}
+
+#calendar-container {
+  max-width: 380px;
+  margin: 0 auto;
+  padding: var(--gap-md);
+  letter-spacing: 0.25ch;
+  user-select: none;
+}
+
+#calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 1px;
+  background: var(--clr-background-muted);
+  border: var(--border-width, 1px) solid var(--clr-border-muted);
+  border-radius: 0 0 var(--border-radius) var(--border-radius);
+  overflow: hidden;
+}
+
+.calendar-day-header {
+  background: var(--clr-foreground);
+  color: var(--clr-text-muted);
+  padding: var(--padding-box-sm);
+  text-align: center;
+}
+
+.calendar-day {
+  background: var(--clr-background);
+  text-align: center;
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: default;
+  transition:
+    opacity calc(var(--transition-time-normal) + 0.1s),
+    transform var(--transition-time-normal);
+  border-radius: var(--border-radius-xs);
+  aspect-ratio: 1 / 1;
+
+  &.empty {
+    background: rgba(0, 0, 0, 0.1);
+  }
+
+  &.future-day {
+    opacity: 0.25;
+    cursor: not-allowed;
+  }
+
+  &.has-dream {
+    background: var(--clr-text);
+    color: var(--clr-background);
+    cursor: pointer;
+  }
+}
+
+#dream-modal:focus-within,
+#dream-modal:focus {
+  all: none;
+}
+
+@media (max-width: 770px) {
+  .calendar-day {
+    min-height: 35px;
+    padding: 8px 4px;
+    font-size: 16px;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .calendar-day.has-dream:hover {
+    opacity: 0.8;
+  }
+}

@@ -1,0 +1,65 @@
+﻿/* ------------------------------------ */
+/*              Yume Nikki              */
+/* ------------------------------------ */
+
+@font-face {
+  font-family: "YumeNikki";
+  src: url("../../fontes/YumeNikkiTitleScreen.ttf.html");
+}
+
+@font-face {
+  font-family: "Pixel Times";
+  src: url("../../fontes/pixel-times.ttf");
+}
+
+:root[data-theme="yume-nikki"] {
+  --font-family-body: "Pixel Times", var(--font-serif);
+  --font-family-heading: "YumeNikki", var(--font-serif);
+
+  /* ---------------------------------- */
+  /*               Base                 */
+  /* ---------------------------------- */
+
+  /* Cor principal */
+  --clr-accent-base: var(--clr-pink);
+
+  /* Texto */
+  --clr-text: var(--clr-red);
+
+  /* Fundos */
+  --clr-background: var(--clr-black-t0);
+
+  /* ---------------------------------- */
+  /*              Paleta                */
+  /* ---------------------------------- */
+
+  --clr-black-t0: #000;
+  --clr-black-t10: #131523;
+  --clr-white: #fff;
+
+  --clr-yellow: #ecd05f;
+  --clr-beige: #876121;
+  --clr-orange: #e81623;
+  --clr-red: #b57184;
+  --clr-pink: #deb2e7;
+  --clr-purple: #290831;
+  /* --clr-blue: rgb(77, 151, 255); */
+  --clr-cyan: #62d1dc;
+  --clr-emerald: #56742c;
+  --clr-green: #0b360b;
+  /* --clr-mint: rgb(144, 233, 192);
+  --clr-sage: rgb(190, 228, 210); */
+  --clr-military: #2f4240;
+
+  --bg-elevated-chroma: 0;
+}
+
+.textShadow {
+  --outline-color: var(--clr-purple);
+}
+
+body {
+  cursor:
+    url("../../img/yume-nikki/cursor.gif") 0 0,
+    default;
+}

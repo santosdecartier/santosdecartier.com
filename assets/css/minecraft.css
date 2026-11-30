@@ -1,0 +1,107 @@
+/* .bgImg {
+  &::before,
+  &::after {
+    content: "";
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+  }
+
+  &::before {
+    background: url(https://web.archive.org/web/20121002215247im_/http://static.minecraftforum.net//public/style_images/mcf/skin/bg-tunnels.png)
+      no-repeat center bottom;
+  }
+
+  &::after {
+    background: url(https://web.archive.org/web/20121002215247im_/http://static.minecraftforum.net//public/style_images/mcf/skin/bg-html-horizon.png)
+      repeat-x center -20px;
+  }
+} */
+
+h2 {
+  color: #9cb2bd;
+  transform: perspective(200px) rotateX(10deg);
+  letter-spacing: 0.1em;
+  text-shadow:
+    0 -1px 0 #fff,
+    0 1px 0 #191c21,
+    0 2px 0 #191c21,
+    0 3px 0 #191c21,
+    0 4px 0 #191c21,
+    0 5px 0 #191c21,
+    0 6px 0 #191c21,
+    0 7px 0 #191c21,
+    0 8px 0 #191c21,
+    0 9px 0 #191c21,
+    0 10px 0 #191c21,
+    0 11px 0 #191c21,
+    0 12px 0 #191c21,
+    0 13px 0 #191c21,
+    0 14px 0 #191c21,
+    0 15px 0 #191c21,
+    0 22px 30px rgba(0, 0, 0, 0.9),
+    0 22px 30px rgba(0, 0, 0, 0.9),
+    0 22px 15px rgba(0, 0, 0, 0.9),
+    0 11px 15px rgba(0, 0, 0, 0.9),
+    0 15px 20px rgba(0, 0, 0, 0.9),
+    0 15px 11px rgba(0, 0, 0, 0.9),
+    0 16px 11px rgba(0, 0, 0, 0.9);
+  width: fit-content;
+  font-size: 2rem;
+  margin-inline: auto;
+  margin-block-end: var(--gap-lg) !important;
+}
+
+/* Créditos do botão a joexmdq */
+/* https://codepen.io/joexmdq/pen/EOMLzg */
+a.btn:any-link,
+label.btn,
+button {
+  background: #999 url("../img/dither/minecraft/btn-bg-dither-lg-color.png") center/cover;
+  image-rendering: pixelated;
+  border: 2px solid #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #ddd;
+  text-shadow: 2px 2px #000a;
+  box-shadow:
+    inset -2px -4px #0006,
+    inset 2px 2px #fff7;
+}
+
+figure:has(.imgPrincipal) {
+  position: relative;
+
+  & figcaption {
+    max-width: 25%;
+    color: var(--clr-yellow-t30);
+    transform: rotate(-20deg);
+    animation: subtitle 0.4s alternate infinite;
+    position: absolute;
+    right: -4%;
+    bottom: 3%;
+    z-index: 10;
+  }
+}
+
+@keyframes subtitle {
+  0% {
+    transform: scale(0.875) rotate(-20deg);
+  }
+  100% {
+    transform: scale(1) rotate(-20deg);
+  }
+}
+
+.box-wrapper.pagePath-wrapper.scrollX {
+  padding: 0 !important;
+}
+
+.pagePath.scrollX-content {
+  background-image: url("../img/minecraft/bg-top.gif");
+  background-size: contain;
+  image-rendering: pixelated;
+}

@@ -1,0 +1,286 @@
+/* ----------------------------------------------
+ * Cartão
+ * ---------------------------------------------- */
+.card-wrapper {
+  --card-transition-time: var(--transition-time-slow);
+
+  height: fit-content !important;
+  width: fit-content !important;
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--border-radius-sm);
+  filter: var(--shadow-lg);
+  transform-style: preserve-3d;
+  will-change: transform;
+  transition: 0.5s var(--cubic-bezier-fast);
+}
+
+.card-wrapper > .card {
+  position: relative;
+  overflow: hidden;
+  border-radius: inherit;
+
+  & > .img-wrapper {
+    border-radius: inherit;
+  }
+}
+
+.card-wrapper > .card::after {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  content: "";
+  pointer-events: none;
+  background: linear-gradient(
+    30deg,
+    rgba(0, 0, 0, 0) 0%,
+    rgba(0, 0, 0, 0) 51.5%,
+    rgba(255, 255, 255, 0.15) 54%,
+    rgba(255, 255, 255, 0.15) 100%
+  );
+  opacity: 0.5;
+  transform: translateY(-36%);
+  transition:
+    transform var(--card-transition-time) ease,
+    opacity var(--card-transition-time) ease;
+}
+
+.card-wrapper.card-float {
+  animation: floatCard 6s ease-in-out infinite;
+}
+
+@keyframes floatCard {
+  0%,
+  100% {
+    transform: perspective(1000px) rotateX(-3deg) rotateY(12deg) rotateZ(-4deg);
+  }
+
+  50% {
+    transform: perspective(1000px) rotateX(1deg) rotateY(8deg) rotateZ(-2deg);
+  }
+}
+
+/* Holográfica */
+
+.card-wrapper.rainbow {
+  isolation: isolate;
+
+  & img {
+    position: relative;
+    z-index: 1;
+  }
+}
+
+.card-wrapper.rainbow::after {
+  content: "";
+  position: absolute;
+  inset: -25%;
+  pointer-events: none;
+  background: conic-gradient(
+    from 0deg,
+    #ff5a5a,
+    #ffd84d,
+    #57ff80,
+    #4fd8ff,
+    #7878ff,
+    #d357ff,
+    #ff5a5a
+  );
+  opacity: 0.35;
+  mix-blend-mode: color-dodge;
+  filter: blur(6px) saturate(1.5);
+  background-size: 250% 250%;
+  animation:
+    holoShift 8s ease-in-out infinite,
+    holoPulse 4s ease-in-out infinite;
+  z-index: 3;
+  transition: var(--transition-time-slow);
+}
+
+@keyframes holoShift {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+@keyframes holoPulse {
+  0%,
+  100% {
+    opacity: 0.25;
+  }
+
+  50% {
+    opacity: 0.45;
+  }
+}
+
+/* Foil Pattern */
+
+.card-wrapper .foil,
+.card-wrapper .reverseFoil {
+  --mx: 50%;
+  --my: 50%;
+  --posx: 50%;
+  --posy: 50%;
+  --grain: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB3aWR0aD0iNTAwIiBoZWlnaHQ9IjUwMCI+CjxmaWx0ZXIgaWQ9Im4iPgo8ZmVUdXJidWxlbmNlIHR5cGU9ImZyYWN0YWxOb2lzZSIgYmFzZUZyZXF1ZW5jeT0iLjciIG51bU9jdGF2ZXM9IjEwIiBzdGl0Y2hUaWxlcz0ic3RpdGNoIj48L2ZlVHVyYnVsZW5jZT4KPC9maWx0ZXI+CjxyZWN0IHdpZHRoPSI1MDAiIGhlaWdodD0iNTAwIiBmaWxsPSIjMDAwIj48L3JlY3Q+CjxyZWN0IHdpZHRoPSI1MDAiIGhlaWdodD0iNTAwIiBmaWx0ZXI9InVybCgjbikiIG9wYWNpdHk9IjAuMyI+PC9yZWN0Pgo8L3N2Zz4=");
+
+  position: absolute;
+  overflow: hidden;
+  inset: 0;
+  pointer-events: none;
+  z-index: 4;
+  mix-blend-mode: color-dodge;
+  opacity: 0.28;
+  filter: brightness(1.05) contrast(1.25) saturate(1.8);
+  transition:
+    opacity var(--transition-time-slow) ease,
+    background-position var(--transition-time-normal) ease,
+    filter var(--transition-time-slow) ease;
+
+  background-image:
+    radial-gradient(
+      circle at var(--mx) var(--my),
+      rgba(255, 255, 255, 0.95) 0%,
+      rgba(255, 255, 255, 0.4) 8%,
+      rgba(255, 255, 255, 0.15) 15%,
+      transparent 25%
+    ),
+    linear-gradient(
+      125deg,
+      transparent 0%,
+      rgba(255, 0, 128, 0.8) 15%,
+      rgba(255, 120, 0, 0.8) 30%,
+      rgba(255, 255, 0, 0.8) 45%,
+      rgba(0, 255, 120, 0.8) 60%,
+      rgba(0, 200, 255, 0.8) 75%,
+      rgba(128, 0, 255, 0.8) 90%,
+      transparent 100%
+    ),
+    var(--grain);
+  background-size:
+    100% 100%,
+    300% 300%,
+    180px 180px;
+  background-position:
+    center,
+    calc(((50% - var(--posx)) * 3) + 50%) calc(((50% - var(--posy)) * 3) + 50%),
+    center;
+  background-repeat: no-repeat, no-repeat, repeat;
+  background-blend-mode: screen, color-dodge, overlay;
+}
+
+.card-wrapper:has(.foil)::before,
+.card-wrapper:has(.reverseFoil)::before,
+.card-wrapper.glareBgPos::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: linear-gradient(
+    120deg,
+    transparent 40%,
+    rgba(255, 255, 255, 0.15) 47%,
+    rgba(255, 255, 255, 0.6) 50%,
+    rgba(255, 255, 255, 0.15) 53%,
+    transparent 60%
+  );
+  background-size: 250% 100%;
+  background-repeat: no-repeat;
+  mix-blend-mode: screen;
+  opacity: 0.6;
+  animation: glareBgPos 6s var(--cubic-bezier) infinite;
+  pointer-events: none;
+  z-index: 5;
+}
+
+@keyframes glareTranslate {
+  from {
+    transform: translateX(-100%) rotate(15deg);
+  }
+
+  to {
+    transform: translateX(100%) rotate(15deg);
+  }
+}
+
+@keyframes glareBgPos {
+  from {
+    background-position: 120% 0;
+  }
+  to {
+    background-position: -120% 0;
+  }
+}
+
+.card-wrapper:not(.fullArt) {
+  --art-clip: inset(9.7% 7.9% 50% 7.9%);
+  --reverse-mask: linear-gradient(#fff 0 0), linear-gradient(#fff 0 0);
+}
+
+.card-wrapper:not(.fullArt) .foil,
+.card-wrapper:not(.fullArt):has(.foil)::before {
+  clip-path: var(--art-clip);
+}
+
+.card-wrapper:not(.fullArt) .reverseFoil,
+.card-wrapper:not(.fullArt):has(.reverseFoil)::before {
+  mask: var(--reverse-mask);
+  mask-size:
+    100% 100%,
+    83.4% 38%;
+  mask-position:
+    0 0,
+    50% 16%;
+  mask-repeat: no-repeat;
+  mask-composite: subtract;
+}
+
+@media (max-width: 770px) {
+  .card-wrapper.card-float {
+    animation: none;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .card-wrapper:is(:hover, :focus-within) {
+    animation-play-state: paused;
+    /* box-shadow:
+      0 8px 10px rgba(0, 0, 0, 0.5),
+      0 14px 16px rgba(0, 0, 0, 0.25); */
+    /* transform: translateY(-14px) perspective(1000px) rotateX(6deg) rotateY(10deg) rotateZ(2deg); */
+    transform: perspective(220px) translate3d(0, 0, 6px) rotateX(2deg);
+    z-index: 5;
+
+    &:not(.card-float) > .card {
+      transform: none !important;
+    }
+    &:not(.card-float) > .card::after {
+      opacity: 1;
+      transform: translateY(-20%);
+    }
+
+    & .img-wrapper:has(img[data-original-src]:not([data-original-src=""])) {
+      transform: scale(1);
+    }
+  }
+
+  .card-wrapper.rainbow:hover::after {
+    opacity: 0.55;
+    filter: blur(16px) saturate(2) brightness(1.2);
+  }
+
+  .card-wrapper:hover .foil,
+  .card-wrapper:hover .reverseFoil {
+    opacity: 0.42;
+    filter: brightness(1.12) contrast(1.35) saturate(2.24);
+  }
+
+  .card-wrapper.glareBgPos:hover {
+    filter: brightness(1.1);
+  }
+}
