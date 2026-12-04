@@ -22,17 +22,16 @@
   <meta content="Essa página concentra todas as listas das minhas obras favoritas em diversas áreas e formatos." name="description">
   <meta content="Favoritos — santosdecartier" property="og:title">
   <meta content="website" property="og:type">
-  <meta content="index.html" property="og:url">
-  <meta content="../assets/img/avatar/kaira.jpg" property="og:image">
+  <meta content="https://santosdecartier.github.io/santosdecartier.com/favoritos/" property="og:url">
+  <meta content="https://santosdecartier.github.io/santosdecartier.com/assets/img/avatar/kaira.jpg" property="og:image">
   <meta content="Essa página concentra todas as listas das minhas obras favoritas em diversas áreas e formatos." property="og:description">
   <link href="../assets/img/favicon/favicon-96x967eb7.png?v=20260828" rel="icon" sizes="96x96" type="image/png">
   <link href="../assets/img/favicon/favicon7eb7.svg?v=20260828" rel="icon" type="image/svg+xml">
-  <link href="../assets/img/favicon/favicon7eb7.ico?v=20260828" rel="shortcut icon">
+  <link href="../assets/img/favicon/favicon7eb7.ico?v=20260828" rel="icon">
   <link href="../assets/img/favicon/apple-touch-icon7eb7.png?v=20260828" rel="apple-touch-icon" sizes="180x180">
   <meta content="santosdecartier" name="apple-mobile-web-app-title">
   <link href="../assets/img/favicon/site7eb7.webmanifest?v=20260828" rel="manifest">
-  <link href="index.html" rel="canonical">
-  <link href="https://fonts.gstatic.com/" rel="preconnect" crossorigin="">
+  <link href="https://santosdecartier.github.io/santosdecartier.com/favoritos/" rel="canonical">
   <link href="../assets/css/style.css" rel="stylesheet">
   <link href="../assets/css/variaveis.css" rel="stylesheet">
   <link href="../assets/css/fonts.css" rel="stylesheet">
@@ -54,34 +53,34 @@
 
   <header class="page-header">
     <div class="page-header-container">
-      <section class="page-header-top">
+      <div class="page-header-top">
         <input id="menu-checkbox" type="checkbox">
         <div class="menu-toggle-wrapper">
           <label class="btn" for="menu-checkbox" id="menu-toggle">
-            <div class="expanding-circles">
+            <span class="expanding-circles">
               <!-- Initial 6 circles -->
-              <div class="circle"></div>
-              <div class="circle"></div>
-              <div class="circle"></div>
-              <div class="circle"></div>
-              <div class="circle"></div>
-              <div class="circle"></div>
+              <span class="circle"></span>
+              <span class="circle"></span>
+              <span class="circle"></span>
+              <span class="circle"></span>
+              <span class="circle"></span>
+              <span class="circle"></span>
               <!-- Extra 6 circles that appear during animation -->
-              <div class="circle extra"></div>
-              <div class="circle extra"></div>
-              <div class="circle extra"></div>
-              <div class="circle extra"></div>
-              <div class="circle extra"></div>
-              <div class="circle extra"></div>
-            </div>
+              <span class="circle extra"></span>
+              <span class="circle extra"></span>
+              <span class="circle extra"></span>
+              <span class="circle extra"></span>
+              <span class="circle extra"></span>
+              <span class="circle extra"></span>
+            </span>
           </label>
         </div>
         <a href="../index.html" class="btn header-logo no-select">
           <span id="header-site-title">santosdecartier</span>
         </a>
-      </section>
+      </div>
 
-      <section class="page-header-content">
+      <div class="page-header-content">
         <hr>
         <nav data-tag="portfolio">
           <h2>Portfolio</h2>
@@ -98,7 +97,7 @@
           <h2>Extra</h2>
           <a href="../favoritos/index.html" class="btn">Gostos </a>
         </nav>
-      </section>
+      </div>
     </div>
   </header>
 
@@ -106,16 +105,16 @@
     <div id="container">
       <main>
         <div class="pagePath-wrapper scrollX">
-          <nav class="pagePath scrollX-content" aria-label="Caminho da página">
+          <div role="navigation" class="pagePath scrollX-content" aria-label="Caminho da página">
             <a href="../index.html" class="pagePath-link pagePath-home">
-              <span class="icone iconeCasa" alt="santosdecartier"></span>
+              <span class="icone iconeCasa" role="img" aria-label="santosdecartier"></span>
             </a>
             <span class="icone iconeChevronRight pagePath-separator" aria-hidden="true"></span>
             <a href="index.html" class="pagePath-link is-current" aria-current="page">favoritos</a>
-          </nav>
+          </div>
         </div>
 
-        <article class="mainHeader">
+        <div class="mainHeader">
           <figure>
             <div class="img-wrapper">
               <img alt="" class="img-header imgPrincipal" src="../assets/img/dither/mulholland-drive-1-dither-large-color.png">
@@ -126,7 +125,7 @@
             <h1 id="tituloPagina">Favoritos</h1>
             <details class="toc-wrapper">
               <summary><span class="icone iconeToc">Conteúdo</span></summary>
-              <nav class="toc">
+              <div role="navigation" class="toc">
                 <ol>
                   <li>
                     <a href="#favoritos">Favoritos</a>
@@ -141,10 +140,10 @@
                     </ol>
                   </li>
                 </ol>
-              </nav>
+              </div>
             </details>
           </section>
-        </article>
+        </div>
 
         <article class="mainContent">
           <p>Essa página concentra todas as listas das minhas obras favoritas em diversas áreas e formatos.</p>
@@ -155,7 +154,7 @@
           <div class="box-wrapper fav-row-wrapper">
             <div class="box">
               <div class="fav-row">
-                <div class="card-wrapper fav-row-item item-ultimate" tooltip="Mulholland Drive (2001) <small>por David Lynch</small>">
+                <div class="card-wrapper fav-row-item item-ultimate" data-tooltip="Mulholland Drive (2001) <small>por David Lynch</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -164,7 +163,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="A Bruxa de Blair (1999) <small>por Daniel Myrick e Eduardo Sánchez</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="A Bruxa de Blair (1999) <small>por Daniel Myrick e Eduardo Sánchez</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -173,7 +172,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Blade Runner (1982) <small>por Ridley Scott</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Blade Runner (1982) <small>por Ridley Scott</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -182,7 +181,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Garota Sombria Caminha pela Noite (2014) <small>por Ana Lily Amirpour</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Garota Sombria Caminha pela Noite (2014) <small>por Ana Lily Amirpour</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -191,7 +190,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Crash (1996) <small>por David Cronenberg</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Crash (1996) <small>por David Cronenberg</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -200,7 +199,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Burning (2018) <small>por Lee Chang-dong</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Burning (2018) <small>por Lee Chang-dong</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -209,7 +208,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Exotica (1994) <small>por Atom Egoyan</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Exotica (1994) <small>por Atom Egoyan</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -218,7 +217,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Duel (1971) <small>por Steven Spielberg</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Duel (1971) <small>por Steven Spielberg</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -227,7 +226,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Kamikaze Girls (2004) <small>por Tetsuya Nakashima</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Kamikaze Girls (2004) <small>por Tetsuya Nakashima</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -236,7 +235,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Heaven Knows What (2015) <small>por Benny Safdie e Josh Safdie</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Heaven Knows What (2015) <small>por Benny Safdie e Josh Safdie</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -245,7 +244,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Les Rendez-vous d'Anna (1978) <small>por Chantal Akerman</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Les Rendez-vous d'Anna (1978) <small>por Chantal Akerman</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -254,7 +253,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Irezumi (1966) <small>por Yasuzō Masumura</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Irezumi (1966) <small>por Yasuzō Masumura</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -263,7 +262,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Louca Obsessão (1990) <small>por Rob Reiner</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Louca Obsessão (1990) <small>por Rob Reiner</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -272,7 +271,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Lady Snowblood (1973) <small>por Toshiya Fujita</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Lady Snowblood (1973) <small>por Toshiya Fujita</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -281,7 +280,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="mid90s (2018) <small>por Jonah Hill</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="mid90s (2018) <small>por Jonah Hill</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -290,7 +289,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="O Homem do Norte (2022) <small>por Robert Eggers</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="O Homem do Norte (2022) <small>por Robert Eggers</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -299,7 +298,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Ritual (2000) <small>por Hideaki Anno</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Ritual (2000) <small>por Hideaki Anno</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -308,7 +307,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Secretária (2002) <small>por Steven Shainberg</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Secretária (2002) <small>por Steven Shainberg</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -317,7 +316,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Twin Peaks: Os Últimos Dias de Laura Palmer (1992) <small>por David Lynch</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Twin Peaks: Os Últimos Dias de Laura Palmer (1992) <small>por David Lynch</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -326,11 +325,11 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Onde Vivem os Monstros (2009) <small>por Spike Jonze</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Onde Vivem os Monstros (2009) <small>por Spike Jonze</small>">
                   <div class="card">
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Tetsuo: O Homem de Ferro (1989) <small>por Shinya Tsukamoto</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Tetsuo: O Homem de Ferro (1989) <small>por Shinya Tsukamoto</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -347,7 +346,7 @@
           <div class="box-wrapper fav-row-wrapper">
             <div class="box">
               <div class="fav-row">
-                <div class="card-wrapper fav-row-item" tooltip="Mr. Robot (2015–2019) <small>por Sam Esmail</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Mr. Robot (2015–2019) <small>por Sam Esmail</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -356,7 +355,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Seinfeld (1989–1998) <small>por Larry David e Jerry Seinfeld</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Seinfeld (1989–1998) <small>por Larry David e Jerry Seinfeld</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -365,7 +364,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Better Call Saul (2015–2022) <small>por Vince Gilligan e Peter Gould</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Better Call Saul (2015–2022) <small>por Vince Gilligan e Peter Gould</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -374,7 +373,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Twin Peaks (1990–1991; 2017) <small>por David Lynch e Mark Frost</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Twin Peaks (1990–1991; 2017) <small>por David Lynch e Mark Frost</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -383,7 +382,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Fargo (2014–2024) <small>por Noah Hawley</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Fargo (2014–2024) <small>por Noah Hawley</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -400,7 +399,7 @@
           <div class="box-wrapper fav-row-wrapper">
             <div class="box">
               <div class="fav-row">
-                <div class="card-wrapper fav-row-item" tooltip="O Fantástico Sr. Raposo (2009) <small>por Wes Anderson</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="O Fantástico Sr. Raposo (2009) <small>por Wes Anderson</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -409,7 +408,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="South Park: Maior, Melhor e Sem Cortes (1999) <small>por Trey Parker</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="South Park: Maior, Melhor e Sem Cortes (1999) <small>por Trey Parker</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -418,7 +417,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Coraline (2009) <small>por Henry Selick</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Coraline (2009) <small>por Henry Selick</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -427,7 +426,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Snoopy, Volte para Casa! (1972) <small>por Bill Melendez</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Snoopy, Volte para Casa! (1972) <small>por Bill Melendez</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -436,7 +435,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="A Fantástica Viagem de Marona (2019) <small>por Anca Damian</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="A Fantástica Viagem de Marona (2019) <small>por Anca Damian</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -453,7 +452,7 @@
           <div class="box-wrapper fav-row-wrapper">
             <div class="box">
               <div class="fav-row">
-                <div class="card-wrapper fav-row-item item-ultimate" tooltip="The End of Evangelion (1997) <small>por Hideaki Anno</small>">
+                <div class="card-wrapper fav-row-item item-ultimate" data-tooltip="The End of Evangelion (1997) <small>por Hideaki Anno</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -462,7 +461,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Serial Experiments Lain (1998) <small>por Yasuyuki Ueda</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Serial Experiments Lain (1998) <small>por Yasuyuki Ueda</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -471,7 +470,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Princesa Mononoke (1997) <small>por Hayao Miyazaki</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Princesa Mononoke (1997) <small>por Hayao Miyazaki</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -480,7 +479,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Nausicaä do Vale do Vento (1984) <small>por Hayao Miyazaki</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Nausicaä do Vale do Vento (1984) <small>por Hayao Miyazaki</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -489,7 +488,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="FLCL (2000) <small>por Kazuya Tsurumaki</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="FLCL (2000) <small>por Kazuya Tsurumaki</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -498,7 +497,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Perfect Blue (1997) <small>por Satoshi Kon</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Perfect Blue (1997) <small>por Satoshi Kon</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -507,7 +506,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Look Back (2024) <small>por Kiyotaka Oshiyama</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Look Back (2024) <small>por Kiyotaka Oshiyama</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -516,7 +515,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Zankyō no Terror (2014) <small>por Shinichiro Watanabe</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Zankyō no Terror (2014) <small>por Shinichiro Watanabe</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -525,7 +524,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Cowboy Bebop (1998) <small>por Shinichiro Watanabe</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Cowboy Bebop (1998) <small>por Shinichiro Watanabe</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -534,7 +533,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="DEVILMAN Crybaby (2018) <small>por Gô Nagai</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="DEVILMAN Crybaby (2018) <small>por Gô Nagai</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -552,7 +551,7 @@
           <div class="box-wrapper fav-row-wrapper">
             <div class="box">
               <div class="fav-row">
-                <div class="card-wrapper fav-row-item" tooltip="Oyasumi Punpun (2007-2013) <small>por Inio Asano</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Oyasumi Punpun (2007-2013) <small>por Inio Asano</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -561,7 +560,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Ajin (2012-2021) <small>por Gamon Sakurai</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Ajin (2012-2021) <small>por Gamon Sakurai</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -570,7 +569,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Uzumaki (1998-1999) <small>por Junji Ito</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Uzumaki (1998-1999) <small>por Junji Ito</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -579,7 +578,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Parasyte (1989-1994) <small>por Hitoshi Iwaaki</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Parasyte (1989-1994) <small>por Hitoshi Iwaaki</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -588,7 +587,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Emanon (2006-2008) <small>por Shinji Kajio</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Emanon (2006-2008) <small>por Shinji Kajio</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -597,7 +596,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Umibe no Onnanoko (2009-2013) <small>por Inio Asano</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Umibe no Onnanoko (2009-2013) <small>por Inio Asano</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -614,7 +613,7 @@
           <div class="box-wrapper fav-row-wrapper">
             <div class="box">
               <div class="fav-row">
-                <div class="card-wrapper fav-row-item" tooltip="what people call low self-esteem is really just seeing yourself the way that other people see you <small>por awakebutstillinbed</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="what people call low self-esteem is really just seeing yourself the way that other people see you <small>por awakebutstillinbed</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -623,7 +622,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="What It Takes To Move Forward <small>por empire! empire! (i was a lonely estate)</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="What It Takes To Move Forward <small>por empire! empire! (i was a lonely estate)</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -632,11 +631,11 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="I'm Wide Awake, It's Morning <small>por Bright Eyes</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="I'm Wide Awake, It's Morning <small>por Bright Eyes</small>">
                   <div class="card">
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Diaries <small>por Chestnut Bakery</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Diaries <small>por Chestnut Bakery</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -645,7 +644,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Eversince <small>por Bladee</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Eversince <small>por Bladee</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -654,7 +653,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Tigers Jaw <small>por Tigers Jaw</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Tigers Jaw <small>por Tigers Jaw</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -663,7 +662,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="American Football <small>por American Football</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="American Football <small>por American Football</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -672,7 +671,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Mitsubishi Suicide <small>por Mitsubishi Suicide</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Mitsubishi Suicide <small>por Mitsubishi Suicide</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -681,7 +680,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Only God Can Judge Me and More <small>por AJJ</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Only God Can Judge Me and More <small>por AJJ</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -690,7 +689,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Surf's Up <small>por The Beach Boys</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Surf's Up <small>por The Beach Boys</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -699,7 +698,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="God Save The Animals <small>por Alex G</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="God Save The Animals <small>por Alex G</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -708,7 +707,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="III <small>por Foxtails</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="III <small>por Foxtails</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -717,7 +716,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Gorillaz <small>por Gorillaz</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Gorillaz <small>por Gorillaz</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -726,7 +725,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Animals <small>por This Town Needs Guns</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Animals <small>por This Town Needs Guns</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -735,7 +734,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="LIL PEEP; PART ONE <small>por Lil Peep</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="LIL PEEP; PART ONE <small>por Lil Peep</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -744,7 +743,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="RePorpoised Phantasies <small>por Machine Girl</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="RePorpoised Phantasies <small>por Machine Girl</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -753,7 +752,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="summer death <small>por Marietta</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="summer death <small>por Marietta</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -762,7 +761,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Trick <small>por Alex G</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Trick <small>por Alex G</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -771,7 +770,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="chaos takes the wheel and i am a passenger <small>por awakebutstillinbed</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="chaos takes the wheel and i am a passenger <small>por awakebutstillinbed</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -780,7 +779,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="gluee <small>por Bladee</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="gluee <small>por Bladee</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -789,7 +788,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Please Be Nice <small>por Camping in Alaska</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Please Be Nice <small>por Camping in Alaska</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -798,7 +797,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Charm <small>por Clairo</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Charm <small>por Clairo</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -807,7 +806,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Artistic Vice <small>por Daniel Johnston</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Artistic Vice <small>por Daniel Johnston</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -816,7 +815,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Either/Or <small>por Elliott Smith</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Either/Or <small>por Elliott Smith</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -825,7 +824,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Scotland, I Wish You Had Stayed <small>por Flatsound</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Scotland, I Wish You Had Stayed <small>por Flatsound</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -834,7 +833,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Fawn <small>por foxtails</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Fawn <small>por foxtails</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -843,7 +842,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="G-Sides <small>por Gorillaz</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="G-Sides <small>por Gorillaz</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -852,7 +851,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Hourglass <small>por idialedyournumber</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Hourglass <small>por idialedyournumber</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -861,7 +860,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Psykos <small>por Yung Lean &amp; Bladee</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Psykos <small>por Yung Lean &amp; Bladee</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -870,7 +869,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="They Drew Blood <small>por If I Die First</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="They Drew Blood <small>por If I Die First</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -879,7 +878,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="crybaby <small>por Lil Peep</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="crybaby <small>por Lil Peep</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -888,7 +887,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Excuses For Travellers <small>por Mojave 3</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Excuses For Travellers <small>por Mojave 3</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -897,7 +896,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Bummer <small>por nothing,nowhere.</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="Bummer <small>por nothing,nowhere.</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -907,7 +906,7 @@
                   </div>
                 </div>
                 
-                <div class="card-wrapper fav-row-item" tooltip="The Magnolia Electric Co. <small>por Songs: Ohia</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="The Magnolia Electric Co. <small>por Songs: Ohia</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -916,7 +915,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="John Krasinski <small>por Summer 2000</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="John Krasinski <small>por Summer 2000</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -925,7 +924,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="The Power of Failing <small>por Mineral</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="The Power of Failing <small>por Mineral</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -934,7 +933,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="The Draft <small>por football, etc.</small>">
+                <div class="card-wrapper fav-row-item" data-tooltip="The Draft <small>por football, etc.</small>">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -952,7 +951,7 @@
             <div class="box">
               <div class="fav-row">
                 
-                <div class="card-wrapper fav-row-item" tooltip="Pokémon Black Version (2010)">
+                <div class="card-wrapper fav-row-item" data-tooltip="Pokémon Black Version (2010)">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -961,7 +960,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Pokémon Black Version 2 (2012)">
+                <div class="card-wrapper fav-row-item" data-tooltip="Pokémon Black Version 2 (2012)">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -970,7 +969,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="Pokémon SoulSilver Version (2009)">
+                <div class="card-wrapper fav-row-item" data-tooltip="Pokémon SoulSilver Version (2009)">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -979,7 +978,7 @@
                     </figure>
                   </div>
                 </div>
-                <div class="card-wrapper fav-row-item" tooltip="The Wolf Among Us (2013)">
+                <div class="card-wrapper fav-row-item" data-tooltip="The Wolf Among Us (2013)">
                   <div class="card">
                     <figure>
                       <div class="img-wrapper">
@@ -1006,18 +1005,19 @@
       <div class="page-footer-top-dir">
         <div class="footer-webrings">
 
-          </a>
-        </div>
+                  </div>
       </div>
     </footer>
-  </div>
+        </article>
+      </main>
+    </div>
 
   <dialog class="modal" id="image-modal">
     <div class="modal-container">
       <div class="modal-body">
         <figure>
           <div class="img-wrapper">
-            <img alt="">
+            <img alt="" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
           </div>
         </figure>
       </div>
@@ -1042,6 +1042,7 @@
   <script src="../assets/js/form-controls.js"></script>
   <script src="../assets/js/tooltips.js" defer=""></script>
   <script src="../assets/js/sazonais.js" defer=""></script>
+  </div>
 </body>
 
 </html>

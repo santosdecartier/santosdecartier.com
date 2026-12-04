@@ -1,0 +1,17 @@
+.bgImg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: url("../img/dither/home-header-dither-large-duotone.png") center / cover no-repeat;
+  image-rendering: pixelated;
+  mix-blend-mode: screen;
+  opacity: 0.18;
+  mask: none;
+}
+
+.page-header,
+#container-wrapper {
+  position: relative;
+  z-index: 1;
+}

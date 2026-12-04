@@ -175,17 +175,17 @@ div.miniblog-item .miniblog-data {
   overflow: hidden;
 }
 
-section.box-wrapper.miniblog-musica.muted.child {
+:is(section, div).box-wrapper.miniblog-musica.muted.child {
   padding: 5px 10px;
   position: relative;
 }
 
-section.box-wrapper.miniblog-musica.muted.child
+:is(section, div).box-wrapper.miniblog-musica.muted.child
   .miniblog-musica-titulo.icone::before {
   --svg: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLWhlYWRwaG9uZXMtaWNvbiBsdWNpZGUtaGVhZHBob25lcyI+PHBhdGggZD0iTTMgMTRoM2EyIDIgMCAwIDEgMiAydjNhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJ2LTdhOSA5IDAgMCAxIDE4IDB2N2EyIDIgMCAwIDEtMiAyaC0xYTIgMiAwIDAgMS0yLTJ2LTNhMiAyIDAgMCAxIDItMmgzIi8+PC9zdmc+");
 }
 
-section.miniblog-texto p:last-child {
+:is(section, div).miniblog-texto p:last-child {
   padding-bottom: 0;
   margin-bottom: 0 !important;
 }

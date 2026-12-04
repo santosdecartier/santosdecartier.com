@@ -23,20 +23,6 @@
   src: url("../fontes/jgs5.ttf") format("truetype");
 }
 
-/* Acme - Fonte 8-bit */
-
-@font-face {
-  font-family: "Acme";
-  src: url("../fontes/Acme/Acme.html\ 9\ Regular.ttf") format("truetype");
-  font-weight: 400;
-}
-
-@font-face {
-  font-family: "Acme";
-  src: url("../fontes/Acme/Acme.html\ 9\ Regular Bold.ttf") format("truetype");
-  font-weight: 700;
-}
-
 /* NEC-APC3 */
 
 @font-face {
@@ -167,22 +153,6 @@
   font-family: "Poppins";
   src: url("../fontes/Poppins/Poppins-BoldItalic.ttf") format("truetype");
   font-weight: 900;
-  font-style: italic;
-}
-
-/* Inter */
-
-@font-face {
-  font-family: "Inter";
-  src: url("../fontes/Inter/Inter-VariableFont_opsz.html\,wght.ttf")
-    format("truetype");
-  font-style: normal;
-}
-
-@font-face {
-  font-family: "Inter";
-  src: url("../fontes/Inter/Inter-Italic-VariableFont_opsz.html\,wght.ttf")
-    format("truetype");
   font-style: italic;
 }
 

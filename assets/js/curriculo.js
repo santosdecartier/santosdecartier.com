@@ -25,10 +25,13 @@ function alternarIdioma(idioma, { updateUrl = true } = {}) {
   });
 
   const label = document.getElementById("resume-label");
-  label.textContent =
-    idiomaAtual === "en" ? label.dataset.enLabel : label.dataset.ptLabel;
+  if (label) {
+    label.textContent =
+      idiomaAtual === "en" ? label.dataset.enLabel : label.dataset.ptLabel;
+  }
 
   const botaoPdf = document.getElementById("gerar-pdf");
+  if (botaoPdf) {
   botaoPdf.dataset.pdfUrl =
     idiomaAtual === "en"
       ? botaoPdf.dataset.enPdfUrl
@@ -41,6 +44,7 @@ function alternarIdioma(idioma, { updateUrl = true } = {}) {
     idiomaAtual === "en"
       ? botaoPdf.dataset.enPdfButtonText
       : botaoPdf.dataset.ptPdfButtonText;
+  }
 
   if (updateUrl) {
     const url = new URL(window.location.href);
@@ -63,7 +67,8 @@ function atualizarHora() {
   const minutos = String(agora.getMinutes()).padStart(2, "0");
   const segundos = String(agora.getSeconds()).padStart(2, "0");
   const horaFormatada = `${horas}:${minutos}:${segundos}`;
-  document.getElementById("hora-atual").textContent = horaFormatada;
+  const elementoHora = document.getElementById("hora-atual");
+  if (elementoHora) elementoHora.textContent = horaFormatada;
 }
 
 setInterval(atualizarHora, 1000);
@@ -71,6 +76,7 @@ atualizarHora();
 
 async function gerarPDF() {
   const botaoPdf = document.getElementById("gerar-pdf");
+  if (!botaoPdf) return;
   const pdfUrl = botaoPdf.dataset.pdfUrl;
   const pdfFileName = botaoPdf.dataset.pdfFileName;
 

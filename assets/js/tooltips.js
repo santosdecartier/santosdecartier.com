@@ -39,7 +39,7 @@ function enableTooltips({
   }
 
   function showTooltip(el) {
-    const title = el.getAttribute("tooltip");
+    const title = el.getAttribute("data-tooltip");
     if (!title) return;
     syncTooltipPortal(el);
     innerDiv.innerHTML = title;
@@ -92,12 +92,12 @@ function enableTooltips({
   }
 
   // aplica tooltip a todos os elementos com o atributo de origem ou tooltip
-  document.querySelectorAll(`[${attribute}], [tooltip]`).forEach((el) => {
-    const title = el.getAttribute("tooltip") || el.getAttribute(attribute);
+  document.querySelectorAll(`[${attribute}], [data-tooltip]`).forEach((el) => {
+    const title = el.getAttribute("data-tooltip") || el.getAttribute(attribute);
     if (!title) return;
 
-    el.setAttribute("tooltip", title);
-    if (attribute !== "tooltip" && el.hasAttribute(attribute)) {
+    el.setAttribute("data-tooltip", title);
+    if (attribute !== "data-tooltip" && el.hasAttribute(attribute)) {
       el.removeAttribute(attribute);
     }
 

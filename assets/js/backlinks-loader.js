@@ -4,13 +4,31 @@
 
 let backlinksData = null;
 
+// Raiz do site e URL dos dados, resolvidas a partir deste script
+// (funciona em qualquer subpágina e no subcaminho do GitHub Pages).
+const backlinksScriptSrc = document.currentScript
+  ? document.currentScript.src
+  : null;
+const siteRoot = backlinksScriptSrc
+  ? new URL("../../", backlinksScriptSrc).href
+  : "";
+
+function resolveSiteAsset(path) {
+  if (siteRoot && typeof path === "string" && /^\/(?!\/)/.test(path)) {
+    return new URL(path.slice(1), siteRoot).href;
+  }
+  return path;
+}
+
 async function loadBacklinksData() {
   if (backlinksData !== null) {
     return backlinksData;
   }
 
   try {
-    const response = await fetch("assets/data/backlinks-data.json");
+    const response = await fetch(
+      siteRoot ? siteRoot + "assets/data/backlinks-data.json" : "assets/data/backlinks-data.json",
+    );
     if (!response.ok) {
       return {};
     }
@@ -65,7 +83,7 @@ async function initBacklinks() {
         let html = "";
 
         if (backlinkData.previewImage) {
-          html += `<img class="backlink__preview-image" src="${backlinkData.previewImage}" alt="" loading="lazy" decoding="async">`;
+          html += `<img class="backlink__preview-image" src="${resolveSiteAsset(backlinkData.previewImage)}" alt="" loading="lazy" decoding="async">`;
         }
 
         if (backlinkData.preview) {

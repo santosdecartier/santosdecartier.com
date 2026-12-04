@@ -33,7 +33,7 @@ strong.titulo {
   font-weight: normal;
 }
 
-nav.table-of-contents {
+:is(nav, div).table-of-contents {
   width: 100%;
   display: flex;
   flex-wrap: nowrap;
@@ -76,7 +76,7 @@ nav.table-of-contents {
 }
 
 @media screen and (max-width: 770px) {
-  nav.table-of-contents {
+  :is(nav, div).table-of-contents {
     display: none;
   }
 
@@ -131,7 +131,7 @@ nav.table-of-contents {
     display: none !important;
   }
 
-  article.mainContent > *:not(.resume) {
+  :is(article, div).mainContent > *:not(.resume) {
     display: none !important;
   }
 
@@ -224,15 +224,15 @@ nav.table-of-contents {
     gap: 2em;
   }
 
-  .resume .page-section--knowledge .conhecimentos-conteudo section {
+  .resume .page-section--knowledge .conhecimentos-conteudo :is(section, div) {
     gap: 6px;
   }
 
-  .resume .page-section--knowledge section h3 {
+  .resume .page-section--knowledge :is(section, div) h3 {
     font-size: 0.75em;
   }
 
-  .resume .page-section--knowledge section ul li {
+  .resume .page-section--knowledge :is(section, div) ul li {
     margin-bottom: 0.3rem;
     font-size: 0.85em;
   }

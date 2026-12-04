@@ -1,10 +1,13 @@
 (function () {
   const DECEMBER = 11;
+  const scriptBase = document.currentScript
+    ? document.currentScript.src
+    : window.location.href;
 
   const effects = [
     {
       month: DECEMBER,
-      scriptPath: "/assets/js/snow.js",
+      scriptPath: new URL("snow.js", scriptBase).href,
       isReady: () => typeof window.snowEffect === "function",
       run: () => window.snowEffect(),
     },

@@ -22,7 +22,11 @@
 
 :is(
   #container :is(main, aside) > :is(article, div) > *,
-  #container :is(main, aside) > :is(article, div) > section > *,
+  #container
+    :is(main, aside)
+    > :is(article, div)
+    > :is(section, :where(div.box-wrapper, div#miniblog))
+    > *,
   #container .galeria-item-desc > *,
   .box-wrapper:not(.col) > .box > *,
   #container :is(p, q, cite, pre, code, figure, blockquote)
@@ -564,7 +568,7 @@ main .mainHeader {
   margin: auto;
 }
 
-article.mainContent {
+:is(article, div).mainContent {
   flex: 1 0;
 
   & > *:first-child {
@@ -591,12 +595,12 @@ article.mainContent {
   z-index: 300;
   padding: 0.4em 0.8em !important;
 
-  & nav.pagePath {
+  & :is(nav, div).pagePath {
     padding: 0;
   }
 }
 
-nav.pagePath {
+:is(nav, div).pagePath {
   display: flex;
   gap: var(--gap-xs);
   font-size: 12px;
@@ -606,19 +610,19 @@ nav.pagePath {
   user-select: none;
 }
 
-nav.pagePath a:any-link {
+:is(nav, div).pagePath a:any-link {
   --clr-link: var(--clr-text-elevated);
 }
 
-nav.pagePath :is(a.pagePath-link, .pagePath-text).is-current {
+:is(nav, div).pagePath :is(a.pagePath-link, .pagePath-text).is-current {
   font-weight: 800;
 }
 
-nav.pagePath .pagePath-text {
+:is(nav, div).pagePath .pagePath-text {
   font-style: italic;
 }
 
-nav.pagePath :is(.pagePath-separator, .pagePath-text) {
+:is(nav, div).pagePath :is(.pagePath-separator, .pagePath-text) {
   color: var(--clr-text-muted);
 }
 
@@ -2415,8 +2419,8 @@ section.separador {
 :is(
   #container .box-wrapper.box-edges,
   #container .box-wrapper.aviso:not(:has(figure:only-child)),
-  #container article.mainContent > .box-wrapper,
-  #container article.mainContent > .col > .box-wrapper
+  #container :is(article, div).mainContent > .box-wrapper,
+  #container :is(article, div).mainContent > .col > .box-wrapper
 ):not(.child) {
   --edge-size: 1em;
   position: relative;
@@ -2721,7 +2725,7 @@ details.toc-wrapper[open] > *:not(summary) {
   animation: animateDown var(--transition-time-normal) linear forwards;
 }
 
-div#container nav.toc {
+div#container :is(nav, div).toc {
   padding: var(--padding-box-sm);
 
   & ol {
@@ -2754,6 +2758,13 @@ details.toc-wrapper > .toc {
  * ---------------------------------------------- */
 
 ul {
+  list-style-type: square;
+}
+
+/* Bloco de créditos (antes um <ul> contendo <p>; mesma aparência, marcação válida) */
+.creditos {
+  margin-block: 1em;
+  padding-inline-start: 40px;
   list-style-type: square;
 }
 
@@ -2967,7 +2978,7 @@ table {
     max-width: 100% !important;
   }
 
-  nav.pagePath {
+  :is(nav, div).pagePath {
     justify-content: center;
   }
 
@@ -3192,7 +3203,13 @@ table {
 }
 
 /* ------------------ 9. Expanding Circles ------------------ */
+.expanding-circles,
+.expanding-circles .circle {
+  unicode-bidi: isolate;
+}
+
 .expanding-circles {
+  display: block;
   width: var(--logo-header-size);
   height: var(--logo-header-size);
   transform: rotate(0);
